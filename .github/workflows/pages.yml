@@ -97,6 +97,8 @@ jobs:
           mkdir -p _site
           cp -r index.html route.js bim-data.js vendor assets _site/
           if [ -f terrain-data.js ]; then cp terrain-data.js _site/; fi
+          if [ -f measure-data.js ]; then cp measure-data.js _site/; fi
+          if [ -d measure ]; then cp -r measure _site/; fi
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
