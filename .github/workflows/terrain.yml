@@ -1,0 +1,42 @@
+name: terrain-data
+
+# 실제 캠퍼스 보행로(OpenStreetMap)와 고도(공개 DEM 타일)를 받아 구간 경사를 추정하고 terrain-data.js 로 저장한다.
+# 키가 필요 없는 공개 자료만 사용. 스크립트가 바뀌면 자동 실행, Actions 탭에서 수동 실행도 가능.
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/fetch_terrain.py', 'scripts/check_terrain.py', '.github/workflows/terrain.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - name: OSM 보행로·건물 + DEM 고도 받기
+        run: python scripts/fetch_terrain.py terrain-data.js
+      - name: 검증
+        shell: bash
+        run: |
+          set -o pipefail
+          { echo "## 캠퍼스 실제 지형 데이터"; echo; python scripts/check_terrain.py terrain-data.js; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: terrain-data
+          path: terrain-data.js
+      - name: 저장소에 반영
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add terrain-data.js
+          git diff --cached --quiet && exit 0
+          git commit -m "캠퍼스 실제 지형 데이터 갱신 (terrain.yml)"
+          git push
