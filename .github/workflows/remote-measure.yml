@@ -1,0 +1,35 @@
+name: remote-measure
+
+# 한남대 경사 원격 측정용 자료 수집 (DEM 2종, OSM, 항공사진, 거리뷰 캡처).
+# 측정 작업 브랜치에 push될 때만 돈다. 결과는 measure-out 브랜치에 커밋한다 (main은 건드리지 않음).
+on:
+  push:
+    branches: ['claude/remote-measure']
+    paths: ['measure/**', '.github/workflows/remote-measure.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow rasterio playwright && python -m playwright install --with-deps chromium
+      - run: python measure/remote_measure.py
+      - name: measure-out 브랜치에 결과 저장
+        if: always()
+        run: |
+          mkdir -p /tmp/o && cp -r measure/out/. /tmp/o/ || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan measure-out
+          git rm -rq --cached . && git clean -fdq -e /tmp
+          cp -r /tmp/o/. . && echo "run ${{ github.run_id }} $(date -u)" > RUN.txt
+          git add -A && git commit -qm "remote-measure ${{ github.sha }}"
+          git push -f origin measure-out
