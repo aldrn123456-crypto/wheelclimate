@@ -1,0 +1,117 @@
+name: test-and-deploy
+
+# WheelClimate 캠퍼스 데모(ASVF 2027 제출용)
+# 1) 경로 추천 성질 검사: 무작위 표본 1000 · 2000 · 3000개 (+ 수동 실행 시 지정 표본)
+# 2) 화면 동작 불변 검사: 원본 화면 384개 상태와 대조
+# 3) 배포본 점검: Pages와 같은 경로로 띄워 샘플 표시·보고서 다운로드·경로 비교 1500건
+# 4) main이면 GitHub Pages 배포 → https://aldrn123456-crypto.github.io/wheelclimate/
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      samples:
+        description: '추가 표본 수 (1000~3000)'
+        required: false
+        default: '2000'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: 자동 점검
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 경로 추천 성질 검사 (무작위 표본 1000 · 2000 · 3000개)
+        shell: bash
+        run: |
+          set -o pipefail
+          : > unit.txt
+          for n in 1000 2000 3000 ${{ github.event.inputs.samples }}; do
+            echo "=== SAMPLES=$n ===" | tee -a unit.txt
+            SAMPLES=$n SEED=$((20261210 + n)) npm test 2>&1 | tee -a unit.txt
+          done
+      - name: 브라우저·한글 글꼴 설치
+        run: |
+          npm install
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+      - name: 화면 동작 불변 검사 (원본 화면 384개 상태와 대조)
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run test:browser 2>&1 | tee browser.txt
+      - name: 배포본 점검 (샘플 표시, 보고서 다운로드, 경로 비교 1500건)
+        env:
+          SAMPLES: '1500'
+        shell: bash
+        run: |
+          set -o pipefail
+          npm run test:site 2>&1 | tee site.txt
+      - name: 결과 요약을 Actions 화면에 표시
+        if: always()
+        shell: bash
+        run: |
+          row() { grep -E '^(not )?ok [0-9]+ - ' "$1" | sed -E 's/^not ok [0-9]+ - (.*)/| 실패 | \1 |/; s/^ok [0-9]+ - (.*)/| 통과 | \1 |/'; }
+          {
+            echo "## WheelClimate 자동 점검"
+            echo
+            echo "### 경로 추천 성질 검사"
+            grep -E 'samples [0-9]+' unit.txt | sed -E 's/^.*(samples [0-9]+)/- \1/' || true
+            echo
+            echo "전체: $(grep -cE '^ok [0-9]+ - ' unit.txt) 통과 / $(grep -cE '^not ok [0-9]+ - ' unit.txt) 실패"
+            for f in browser.txt site.txt; do
+              [ -f "$f" ] || continue
+              echo
+              [ "$f" = browser.txt ] && echo "### 화면 동작 불변 검사" || echo "### 배포본 점검"
+              echo
+              echo "| 결과 | 항목 |"
+              echo "|---|---|"
+              row "$f"
+            done
+            echo
+            [ -f test/out/summary.md ] && cat test/out/summary.md
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: 점검 결과·제출용 단일 HTML 올리기
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wheelclimate-check
+          path: |
+            test/out/
+            dist/WheelClimate.html
+          if-no-files-found: ignore
+      - name: Pages용 파일 묶기
+        run: |
+          mkdir -p _site
+          cp index.html route.js _site/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: GitHub Pages 배포
+    needs: test
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

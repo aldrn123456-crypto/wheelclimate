@@ -1,0 +1,1922 @@
+[
+ {
+  "key": "hannam|0|gate|gate",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e4f0e4dd67fea635"
+ },
+ {
+  "key": "hannam|0|gate|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">128 m</td><td class=\"n\"><b>128 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.4%</td><td class=\"n\"><b>6.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "1d1fea2506801326"
+ },
+ {
+  "key": "hannam|0|gate|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">280 m</td><td class=\"n\"><b>280 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.8분</td><td class=\"n\"><b>5.8분</b></td></tr>",
+  "svg": "39e98c4eaa18c342"
+ },
+ {
+  "key": "hannam|0|gate|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">223 m</td><td class=\"n\"><b>409 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">64%</td><td class=\"n\"><b>46%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.6분</td><td class=\"n\"><b>8.5분</b></td></tr>",
+  "svg": "48c515d79a687820"
+ },
+ {
+  "key": "hannam|0|gate|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">391 m</td><td class=\"n\"><b>494 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">27%</td><td class=\"n\"><b>45%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.1분</td><td class=\"n\"><b>10.3분</b></td></tr>",
+  "svg": "c2c1acb63590f1a4"
+ },
+ {
+  "key": "hannam|0|gate|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">484 m</td><td class=\"n\"><b>587 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">5개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">33%</td><td class=\"n\"><b>47%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">10.1분</td><td class=\"n\"><b>12.2분</b></td></tr>",
+  "svg": "f512008f02cb2b95"
+ },
+ {
+  "key": "hannam|0|gate|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">365 m</td><td class=\"n\"><b>365 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.8%</td><td class=\"n\"><b>2.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">39%</td><td class=\"n\"><b>39%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.6분</td><td class=\"n\"><b>7.6분</b></td></tr>",
+  "svg": "a00e3d6b4e8438e0"
+ },
+ {
+  "key": "hannam|0|gate|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">200 m</td><td class=\"n\"><b>200 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.1%</td><td class=\"n\"><b>2.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.2분</td><td class=\"n\"><b>4.2분</b></td></tr>",
+  "svg": "b4ed7e0523da94f8"
+ },
+ {
+  "key": "hannam|0|main|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">128 m</td><td class=\"n\"><b>128 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.4%</td><td class=\"n\"><b>6.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "1d1fea2506801326"
+ },
+ {
+  "key": "hannam|0|main|main",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e4f0e4dd67fea635"
+ },
+ {
+  "key": "hannam|0|main|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">167 m</td><td class=\"n\"><b>167 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.5분</td><td class=\"n\"><b>3.5분</b></td></tr>",
+  "svg": "28131c26678f9b57"
+ },
+ {
+  "key": "hannam|0|main|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">95 m</td><td class=\"n\"><b>296 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">70%</td><td class=\"n\"><b>58%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.0분</td><td class=\"n\"><b>6.2분</b></td></tr>",
+  "svg": "4645c20deb3c1e1e"
+ },
+ {
+  "key": "hannam|0|main|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">278 m</td><td class=\"n\"><b>381 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">32%</td><td class=\"n\"><b>53%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.8분</td><td class=\"n\"><b>7.9분</b></td></tr>",
+  "svg": "62ed0be12c150179"
+ },
+ {
+  "key": "hannam|0|main|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">371 m</td><td class=\"n\"><b>474 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">39%</td><td class=\"n\"><b>55%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.7분</td><td class=\"n\"><b>9.9분</b></td></tr>",
+  "svg": "dfbfa97634fc179b"
+ },
+ {
+  "key": "hannam|0|main|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">252 m</td><td class=\"n\"><b>252 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3%</td><td class=\"n\"><b>3%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.3분</td><td class=\"n\"><b>5.3분</b></td></tr>",
+  "svg": "3f05a16af245f01b"
+ },
+ {
+  "key": "hannam|0|main|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">87 m</td><td class=\"n\"><b>87 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3%</td><td class=\"n\"><b>3%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.8분</td><td class=\"n\"><b>1.8분</b></td></tr>",
+  "svg": "8a035bcf43445571"
+ },
+ {
+  "key": "hannam|0|lib|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">280 m</td><td class=\"n\"><b>280 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.8분</td><td class=\"n\"><b>5.8분</b></td></tr>",
+  "svg": "39e98c4eaa18c342"
+ },
+ {
+  "key": "hannam|0|lib|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">167 m</td><td class=\"n\"><b>167 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.5분</td><td class=\"n\"><b>3.5분</b></td></tr>",
+  "svg": "28131c26678f9b57"
+ },
+ {
+  "key": "hannam|0|lib|lib",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e4f0e4dd67fea635"
+ },
+ {
+  "key": "hannam|0|lib|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">129 m</td><td class=\"n\"><b>129 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.5%</td><td class=\"n\"><b>3.5%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">80%</td><td class=\"n\"><b>80%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "3c14346a765eef26"
+ },
+ {
+  "key": "hannam|0|lib|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">111 m</td><td class=\"n\"><b>289 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>66%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.3분</td><td class=\"n\"><b>6.0분</b></td></tr>",
+  "svg": "0d89d0d2313de653"
+ },
+ {
+  "key": "hannam|0|lib|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">204 m</td><td class=\"n\"><b>382 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">38%</td><td class=\"n\"><b>64%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.3분</td><td class=\"n\"><b>8.0분</b></td></tr>",
+  "svg": "9c6595ce485bdcd8"
+ },
+ {
+  "key": "hannam|0|lib|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">160 m</td><td class=\"n\"><b>160 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">5.1%</td><td class=\"n\"><b>5.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">70%</td><td class=\"n\"><b>70%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.3분</td><td class=\"n\"><b>3.3분</b></td></tr>",
+  "svg": "3d3be4d44e6093fa"
+ },
+ {
+  "key": "hannam|0|lib|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">80 m</td><td class=\"n\"><b>80 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.7분</td><td class=\"n\"><b>1.7분</b></td></tr>",
+  "svg": "bb26c3f29ce4b6dd"
+ },
+ {
+  "key": "hannam|0|stu|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">223 m</td><td class=\"n\"><b>409 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">64%</td><td class=\"n\"><b>46%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.6분</td><td class=\"n\"><b>8.5분</b></td></tr>",
+  "svg": "48c515d79a687820"
+ },
+ {
+  "key": "hannam|0|stu|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">95 m</td><td class=\"n\"><b>296 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">70%</td><td class=\"n\"><b>58%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.0분</td><td class=\"n\"><b>6.2분</b></td></tr>",
+  "svg": "4645c20deb3c1e1e"
+ },
+ {
+  "key": "hannam|0|stu|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">129 m</td><td class=\"n\"><b>129 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.5%</td><td class=\"n\"><b>3.5%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">80%</td><td class=\"n\"><b>80%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "3c14346a765eef26"
+ },
+ {
+  "key": "hannam|0|stu|stu",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e4f0e4dd67fea635"
+ },
+ {
+  "key": "hannam|0|stu|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">240 m</td><td class=\"n\"><b>418 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">52%</td><td class=\"n\"><b>70%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.0분</td><td class=\"n\"><b>8.7분</b></td></tr>",
+  "svg": "051b3e5351eb9b31"
+ },
+ {
+  "key": "hannam|0|stu|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">295 m</td><td class=\"n\"><b>511 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>6개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">80%</td><td class=\"n\"><b>68%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.1분</td><td class=\"n\"><b>10.6분</b></td></tr>",
+  "svg": "cba200f744d2a210"
+ },
+ {
+  "key": "hannam|0|stu|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">289 m</td><td class=\"n\"><b>289 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">5.1%</td><td class=\"n\"><b>5.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">74%</td><td class=\"n\"><b>74%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.0분</td><td class=\"n\"><b>6.0분</b></td></tr>",
+  "svg": "138b7638d665074c"
+ },
+ {
+  "key": "hannam|0|stu|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">182 m</td><td class=\"n\"><b>209 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>61%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.8분</td><td class=\"n\"><b>4.4분</b></td></tr>",
+  "svg": "a2ac9a966c3955db"
+ },
+ {
+  "key": "hannam|0|eng|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">391 m</td><td class=\"n\"><b>494 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">27%</td><td class=\"n\"><b>45%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.1분</td><td class=\"n\"><b>10.3분</b></td></tr>",
+  "svg": "c2c1acb63590f1a4"
+ },
+ {
+  "key": "hannam|0|eng|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">278 m</td><td class=\"n\"><b>381 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">32%</td><td class=\"n\"><b>53%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.8분</td><td class=\"n\"><b>7.9분</b></td></tr>",
+  "svg": "62ed0be12c150179"
+ },
+ {
+  "key": "hannam|0|eng|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">111 m</td><td class=\"n\"><b>289 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>66%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.3분</td><td class=\"n\"><b>6.0분</b></td></tr>",
+  "svg": "0d89d0d2313de653"
+ },
+ {
+  "key": "hannam|0|eng|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">240 m</td><td class=\"n\"><b>418 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">52%</td><td class=\"n\"><b>70%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.0분</td><td class=\"n\"><b>8.7분</b></td></tr>",
+  "svg": "051b3e5351eb9b31"
+ },
+ {
+  "key": "hannam|0|eng|eng",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e4f0e4dd67fea635"
+ },
+ {
+  "key": "hannam|0|eng|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">93 m</td><td class=\"n\"><b>93 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">7.6%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.9분</td><td class=\"n\"><b>1.9분</b></td></tr>",
+  "svg": "d5d1c3dd9d91f638"
+ },
+ {
+  "key": "hannam|0|eng|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">129 m</td><td class=\"n\"><b>129 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.9%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "10a1a916fd64a4e2"
+ },
+ {
+  "key": "hannam|0|eng|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">191 m</td><td class=\"n\"><b>294 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">24%</td><td class=\"n\"><b>54%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.0분</td><td class=\"n\"><b>6.1분</b></td></tr>",
+  "svg": "09f386bc10217882"
+ },
+ {
+  "key": "hannam|0|dorm|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">484 m</td><td class=\"n\"><b>587 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">5개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">33%</td><td class=\"n\"><b>47%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">10.1분</td><td class=\"n\"><b>12.2분</b></td></tr>",
+  "svg": "f512008f02cb2b95"
+ },
+ {
+  "key": "hannam|0|dorm|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">371 m</td><td class=\"n\"><b>474 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">39%</td><td class=\"n\"><b>55%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.7분</td><td class=\"n\"><b>9.9분</b></td></tr>",
+  "svg": "dfbfa97634fc179b"
+ },
+ {
+  "key": "hannam|0|dorm|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">204 m</td><td class=\"n\"><b>382 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">38%</td><td class=\"n\"><b>64%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.3분</td><td class=\"n\"><b>8.0분</b></td></tr>",
+  "svg": "9c6595ce485bdcd8"
+ },
+ {
+  "key": "hannam|0|dorm|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">295 m</td><td class=\"n\"><b>511 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>6개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">80%</td><td class=\"n\"><b>68%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.1분</td><td class=\"n\"><b>10.6분</b></td></tr>",
+  "svg": "cba200f744d2a210"
+ },
+ {
+  "key": "hannam|0|dorm|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">93 m</td><td class=\"n\"><b>93 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">7.6%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.9분</td><td class=\"n\"><b>1.9분</b></td></tr>",
+  "svg": "d5d1c3dd9d91f638"
+ },
+ {
+  "key": "hannam|0|dorm|dorm",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e4f0e4dd67fea635"
+ },
+ {
+  "key": "hannam|0|dorm|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">222 m</td><td class=\"n\"><b>222 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">7.6%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.6분</td><td class=\"n\"><b>4.6분</b></td></tr>",
+  "svg": "2356be9ad48f78f8"
+ },
+ {
+  "key": "hannam|0|dorm|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">284 m</td><td class=\"n\"><b>387 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">36%</td><td class=\"n\"><b>56%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.9분</td><td class=\"n\"><b>8.1분</b></td></tr>",
+  "svg": "e148f83978cdf5bb"
+ },
+ {
+  "key": "hannam|0|gym|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">365 m</td><td class=\"n\"><b>365 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.8%</td><td class=\"n\"><b>2.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">39%</td><td class=\"n\"><b>39%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.6분</td><td class=\"n\"><b>7.6분</b></td></tr>",
+  "svg": "a00e3d6b4e8438e0"
+ },
+ {
+  "key": "hannam|0|gym|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">252 m</td><td class=\"n\"><b>252 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3%</td><td class=\"n\"><b>3%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.3분</td><td class=\"n\"><b>5.3분</b></td></tr>",
+  "svg": "3f05a16af245f01b"
+ },
+ {
+  "key": "hannam|0|gym|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">160 m</td><td class=\"n\"><b>160 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">5.1%</td><td class=\"n\"><b>5.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">70%</td><td class=\"n\"><b>70%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.3분</td><td class=\"n\"><b>3.3분</b></td></tr>",
+  "svg": "3d3be4d44e6093fa"
+ },
+ {
+  "key": "hannam|0|gym|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">289 m</td><td class=\"n\"><b>289 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">5.1%</td><td class=\"n\"><b>5.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">74%</td><td class=\"n\"><b>74%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.0분</td><td class=\"n\"><b>6.0분</b></td></tr>",
+  "svg": "138b7638d665074c"
+ },
+ {
+  "key": "hannam|0|gym|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">129 m</td><td class=\"n\"><b>129 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.9%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "10a1a916fd64a4e2"
+ },
+ {
+  "key": "hannam|0|gym|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">222 m</td><td class=\"n\"><b>222 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">7.6%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.6분</td><td class=\"n\"><b>4.6분</b></td></tr>",
+  "svg": "2356be9ad48f78f8"
+ },
+ {
+  "key": "hannam|0|gym|gym",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e4f0e4dd67fea635"
+ },
+ {
+  "key": "hannam|0|gym|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">165 m</td><td class=\"n\"><b>165 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.8%</td><td class=\"n\"><b>2.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.4분</td><td class=\"n\"><b>3.4분</b></td></tr>",
+  "svg": "089334d18b399702"
+ },
+ {
+  "key": "hannam|0|plaza|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">200 m</td><td class=\"n\"><b>200 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.1%</td><td class=\"n\"><b>2.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.2분</td><td class=\"n\"><b>4.2분</b></td></tr>",
+  "svg": "b4ed7e0523da94f8"
+ },
+ {
+  "key": "hannam|0|plaza|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">87 m</td><td class=\"n\"><b>87 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3%</td><td class=\"n\"><b>3%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.8분</td><td class=\"n\"><b>1.8분</b></td></tr>",
+  "svg": "8a035bcf43445571"
+ },
+ {
+  "key": "hannam|0|plaza|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">80 m</td><td class=\"n\"><b>80 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.7분</td><td class=\"n\"><b>1.7분</b></td></tr>",
+  "svg": "bb26c3f29ce4b6dd"
+ },
+ {
+  "key": "hannam|0|plaza|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">182 m</td><td class=\"n\"><b>209 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>61%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.8분</td><td class=\"n\"><b>4.4분</b></td></tr>",
+  "svg": "a2ac9a966c3955db"
+ },
+ {
+  "key": "hannam|0|plaza|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">191 m</td><td class=\"n\"><b>294 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">24%</td><td class=\"n\"><b>54%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.0분</td><td class=\"n\"><b>6.1분</b></td></tr>",
+  "svg": "09f386bc10217882"
+ },
+ {
+  "key": "hannam|0|plaza|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">284 m</td><td class=\"n\"><b>387 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">36%</td><td class=\"n\"><b>56%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.9분</td><td class=\"n\"><b>8.1분</b></td></tr>",
+  "svg": "e148f83978cdf5bb"
+ },
+ {
+  "key": "hannam|0|plaza|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">165 m</td><td class=\"n\"><b>165 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.8%</td><td class=\"n\"><b>2.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.4분</td><td class=\"n\"><b>3.4분</b></td></tr>",
+  "svg": "089334d18b399702"
+ },
+ {
+  "key": "hannam|0|plaza|plaza",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e4f0e4dd67fea635"
+ },
+ {
+  "key": "hannam|1|gate|gate",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "abf0fb9e4873fce3"
+ },
+ {
+  "key": "hannam|1|gate|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">128 m</td><td class=\"n\"><b>128 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.4%</td><td class=\"n\"><b>6.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "3aa42c114f2519e8"
+ },
+ {
+  "key": "hannam|1|gate|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">280 m</td><td class=\"n\"><b>280 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">19%</td><td class=\"n\"><b>19%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.8분</td><td class=\"n\"><b>5.8분</b></td></tr>",
+  "svg": "8d526ac60264294a"
+ },
+ {
+  "key": "hannam|1|gate|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">223 m</td><td class=\"n\"><b>409 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">34%</td><td class=\"n\"><b>28%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.6분</td><td class=\"n\"><b>8.5분</b></td></tr>",
+  "svg": "f3a65e29cb83fee0"
+ },
+ {
+  "key": "hannam|1|gate|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">391 m</td><td class=\"n\"><b>494 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">16%</td><td class=\"n\"><b>33%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.1분</td><td class=\"n\"><b>10.3분</b></td></tr>",
+  "svg": "04e97915e0df1365"
+ },
+ {
+  "key": "hannam|1|gate|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">484 m</td><td class=\"n\"><b>587 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">5개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">23%</td><td class=\"n\"><b>36%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">10.1분</td><td class=\"n\"><b>12.2분</b></td></tr>",
+  "svg": "501f7f19dca60c97"
+ },
+ {
+  "key": "hannam|1|gate|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">365 m</td><td class=\"n\"><b>365 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.8%</td><td class=\"n\"><b>2.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">29%</td><td class=\"n\"><b>29%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.6분</td><td class=\"n\"><b>7.6분</b></td></tr>",
+  "svg": "d787dcc931279d5d"
+ },
+ {
+  "key": "hannam|1|gate|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">200 m</td><td class=\"n\"><b>200 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.1%</td><td class=\"n\"><b>2.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.2분</td><td class=\"n\"><b>4.2분</b></td></tr>",
+  "svg": "6cf54be2723036bd"
+ },
+ {
+  "key": "hannam|1|main|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">128 m</td><td class=\"n\"><b>128 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.4%</td><td class=\"n\"><b>6.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "3aa42c114f2519e8"
+ },
+ {
+  "key": "hannam|1|main|main",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "abf0fb9e4873fce3"
+ },
+ {
+  "key": "hannam|1|main|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">167 m</td><td class=\"n\"><b>167 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">18%</td><td class=\"n\"><b>18%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.5분</td><td class=\"n\"><b>3.5분</b></td></tr>",
+  "svg": "696c36836fcc9a75"
+ },
+ {
+  "key": "hannam|1|main|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">95 m</td><td class=\"n\"><b>296 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>32%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.0분</td><td class=\"n\"><b>6.2분</b></td></tr>",
+  "svg": "ba79f7183138655e"
+ },
+ {
+  "key": "hannam|1|main|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">278 m</td><td class=\"n\"><b>381 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">15%</td><td class=\"n\"><b>37%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.8분</td><td class=\"n\"><b>7.9분</b></td></tr>",
+  "svg": "96edcfb6f1af6cd8"
+ },
+ {
+  "key": "hannam|1|main|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">371 m</td><td class=\"n\"><b>474 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">23%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.7분</td><td class=\"n\"><b>9.9분</b></td></tr>",
+  "svg": "46cc3ef79c78f09a"
+ },
+ {
+  "key": "hannam|1|main|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">252 m</td><td class=\"n\"><b>252 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3%</td><td class=\"n\"><b>3%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">33%</td><td class=\"n\"><b>33%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.3분</td><td class=\"n\"><b>5.3분</b></td></tr>",
+  "svg": "1b353c805cc05ca5"
+ },
+ {
+  "key": "hannam|1|main|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">87 m</td><td class=\"n\"><b>87 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3%</td><td class=\"n\"><b>3%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.8분</td><td class=\"n\"><b>1.8분</b></td></tr>",
+  "svg": "f3957b41c0e084dc"
+ },
+ {
+  "key": "hannam|1|lib|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">280 m</td><td class=\"n\"><b>280 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">19%</td><td class=\"n\"><b>19%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.8분</td><td class=\"n\"><b>5.8분</b></td></tr>",
+  "svg": "8d526ac60264294a"
+ },
+ {
+  "key": "hannam|1|lib|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">167 m</td><td class=\"n\"><b>167 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">18%</td><td class=\"n\"><b>18%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.5분</td><td class=\"n\"><b>3.5분</b></td></tr>",
+  "svg": "696c36836fcc9a75"
+ },
+ {
+  "key": "hannam|1|lib|lib",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "abf0fb9e4873fce3"
+ },
+ {
+  "key": "hannam|1|lib|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">129 m</td><td class=\"n\"><b>129 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.5%</td><td class=\"n\"><b>3.5%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "e7323c4c025eb300"
+ },
+ {
+  "key": "hannam|1|lib|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">111 m</td><td class=\"n\"><b>289 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">10%</td><td class=\"n\"><b>48%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.3분</td><td class=\"n\"><b>6.0분</b></td></tr>",
+  "svg": "fdda60d4faa37188"
+ },
+ {
+  "key": "hannam|1|lib|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">204 m</td><td class=\"n\"><b>382 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">28%</td><td class=\"n\"><b>48%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.3분</td><td class=\"n\"><b>8.0분</b></td></tr>",
+  "svg": "3744067af06090b5"
+ },
+ {
+  "key": "hannam|1|lib|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">160 m</td><td class=\"n\"><b>160 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">5.1%</td><td class=\"n\"><b>5.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.3분</td><td class=\"n\"><b>3.3분</b></td></tr>",
+  "svg": "aeeae8dde673805e"
+ },
+ {
+  "key": "hannam|1|lib|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">80 m</td><td class=\"n\"><b>80 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">15%</td><td class=\"n\"><b>15%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.7분</td><td class=\"n\"><b>1.7분</b></td></tr>",
+  "svg": "aea3921d91f86722"
+ },
+ {
+  "key": "hannam|1|stu|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">223 m</td><td class=\"n\"><b>409 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">34%</td><td class=\"n\"><b>28%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.6분</td><td class=\"n\"><b>8.5분</b></td></tr>",
+  "svg": "f3a65e29cb83fee0"
+ },
+ {
+  "key": "hannam|1|stu|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">95 m</td><td class=\"n\"><b>296 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>32%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.0분</td><td class=\"n\"><b>6.2분</b></td></tr>",
+  "svg": "ba79f7183138655e"
+ },
+ {
+  "key": "hannam|1|stu|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">129 m</td><td class=\"n\"><b>129 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.5%</td><td class=\"n\"><b>3.5%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "e7323c4c025eb300"
+ },
+ {
+  "key": "hannam|1|stu|stu",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "abf0fb9e4873fce3"
+ },
+ {
+  "key": "hannam|1|stu|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">240 m</td><td class=\"n\"><b>418 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">32%</td><td class=\"n\"><b>48%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.0분</td><td class=\"n\"><b>8.7분</b></td></tr>",
+  "svg": "60642db3ea3a3f10"
+ },
+ {
+  "key": "hannam|1|stu|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">295 m</td><td class=\"n\"><b>511 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>6개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>49%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.1분</td><td class=\"n\"><b>10.6분</b></td></tr>",
+  "svg": "5f21746b9e27d767"
+ },
+ {
+  "key": "hannam|1|stu|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">289 m</td><td class=\"n\"><b>289 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">5.1%</td><td class=\"n\"><b>5.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.0분</td><td class=\"n\"><b>6.0분</b></td></tr>",
+  "svg": "b31f7ac37d3df8ef"
+ },
+ {
+  "key": "hannam|1|stu|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">182 m</td><td class=\"n\"><b>209 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>37%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.8분</td><td class=\"n\"><b>4.4분</b></td></tr>",
+  "svg": "0790db83082604c6"
+ },
+ {
+  "key": "hannam|1|eng|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">391 m</td><td class=\"n\"><b>494 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">16%</td><td class=\"n\"><b>33%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.1분</td><td class=\"n\"><b>10.3분</b></td></tr>",
+  "svg": "04e97915e0df1365"
+ },
+ {
+  "key": "hannam|1|eng|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">278 m</td><td class=\"n\"><b>381 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">15%</td><td class=\"n\"><b>37%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.8분</td><td class=\"n\"><b>7.9분</b></td></tr>",
+  "svg": "96edcfb6f1af6cd8"
+ },
+ {
+  "key": "hannam|1|eng|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">111 m</td><td class=\"n\"><b>289 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">10%</td><td class=\"n\"><b>48%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.3분</td><td class=\"n\"><b>6.0분</b></td></tr>",
+  "svg": "fdda60d4faa37188"
+ },
+ {
+  "key": "hannam|1|eng|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">240 m</td><td class=\"n\"><b>418 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">32%</td><td class=\"n\"><b>48%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.0분</td><td class=\"n\"><b>8.7분</b></td></tr>",
+  "svg": "60642db3ea3a3f10"
+ },
+ {
+  "key": "hannam|1|eng|eng",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "abf0fb9e4873fce3"
+ },
+ {
+  "key": "hannam|1|eng|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">93 m</td><td class=\"n\"><b>93 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">7.6%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.9분</td><td class=\"n\"><b>1.9분</b></td></tr>",
+  "svg": "40d52cec88c29b14"
+ },
+ {
+  "key": "hannam|1|eng|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">129 m</td><td class=\"n\"><b>129 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.9%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>45%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "b1301a215161fe2d"
+ },
+ {
+  "key": "hannam|1|eng|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">191 m</td><td class=\"n\"><b>294 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">12%</td><td class=\"n\"><b>42%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.0분</td><td class=\"n\"><b>6.1분</b></td></tr>",
+  "svg": "e1220d3a395b78e5"
+ },
+ {
+  "key": "hannam|1|dorm|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">484 m</td><td class=\"n\"><b>587 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">5개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">23%</td><td class=\"n\"><b>36%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">10.1분</td><td class=\"n\"><b>12.2분</b></td></tr>",
+  "svg": "501f7f19dca60c97"
+ },
+ {
+  "key": "hannam|1|dorm|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">371 m</td><td class=\"n\"><b>474 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">23%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.7분</td><td class=\"n\"><b>9.9분</b></td></tr>",
+  "svg": "46cc3ef79c78f09a"
+ },
+ {
+  "key": "hannam|1|dorm|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">204 m</td><td class=\"n\"><b>382 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">28%</td><td class=\"n\"><b>48%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.3분</td><td class=\"n\"><b>8.0분</b></td></tr>",
+  "svg": "3744067af06090b5"
+ },
+ {
+  "key": "hannam|1|dorm|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">295 m</td><td class=\"n\"><b>511 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>6개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>49%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.1분</td><td class=\"n\"><b>10.6분</b></td></tr>",
+  "svg": "5f21746b9e27d767"
+ },
+ {
+  "key": "hannam|1|dorm|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">93 m</td><td class=\"n\"><b>93 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">7.6%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.9분</td><td class=\"n\"><b>1.9분</b></td></tr>",
+  "svg": "40d52cec88c29b14"
+ },
+ {
+  "key": "hannam|1|dorm|dorm",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "abf0fb9e4873fce3"
+ },
+ {
+  "key": "hannam|1|dorm|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">222 m</td><td class=\"n\"><b>222 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">7.6%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">47%</td><td class=\"n\"><b>47%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.6분</td><td class=\"n\"><b>4.6분</b></td></tr>",
+  "svg": "1426ee15ff90a7a8"
+ },
+ {
+  "key": "hannam|1|dorm|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">284 m</td><td class=\"n\"><b>387 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">25%</td><td class=\"n\"><b>44%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.9분</td><td class=\"n\"><b>8.1분</b></td></tr>",
+  "svg": "e1f8a87077bc249a"
+ },
+ {
+  "key": "hannam|1|gym|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">365 m</td><td class=\"n\"><b>365 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.8%</td><td class=\"n\"><b>2.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">29%</td><td class=\"n\"><b>29%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.6분</td><td class=\"n\"><b>7.6분</b></td></tr>",
+  "svg": "d787dcc931279d5d"
+ },
+ {
+  "key": "hannam|1|gym|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">252 m</td><td class=\"n\"><b>252 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3%</td><td class=\"n\"><b>3%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">33%</td><td class=\"n\"><b>33%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.3분</td><td class=\"n\"><b>5.3분</b></td></tr>",
+  "svg": "1b353c805cc05ca5"
+ },
+ {
+  "key": "hannam|1|gym|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">160 m</td><td class=\"n\"><b>160 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">5.1%</td><td class=\"n\"><b>5.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.3분</td><td class=\"n\"><b>3.3분</b></td></tr>",
+  "svg": "aeeae8dde673805e"
+ },
+ {
+  "key": "hannam|1|gym|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">289 m</td><td class=\"n\"><b>289 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">5.1%</td><td class=\"n\"><b>5.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.0분</td><td class=\"n\"><b>6.0분</b></td></tr>",
+  "svg": "b31f7ac37d3df8ef"
+ },
+ {
+  "key": "hannam|1|gym|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">129 m</td><td class=\"n\"><b>129 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.9%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>45%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "b1301a215161fe2d"
+ },
+ {
+  "key": "hannam|1|gym|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">222 m</td><td class=\"n\"><b>222 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">7.6%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">47%</td><td class=\"n\"><b>47%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.6분</td><td class=\"n\"><b>4.6분</b></td></tr>",
+  "svg": "1426ee15ff90a7a8"
+ },
+ {
+  "key": "hannam|1|gym|gym",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "abf0fb9e4873fce3"
+ },
+ {
+  "key": "hannam|1|gym|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">165 m</td><td class=\"n\"><b>165 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.8%</td><td class=\"n\"><b>2.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.4분</td><td class=\"n\"><b>3.4분</b></td></tr>",
+  "svg": "e4b5ea7f48418351"
+ },
+ {
+  "key": "hannam|1|plaza|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">200 m</td><td class=\"n\"><b>200 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.1%</td><td class=\"n\"><b>2.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.2분</td><td class=\"n\"><b>4.2분</b></td></tr>",
+  "svg": "6cf54be2723036bd"
+ },
+ {
+  "key": "hannam|1|plaza|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">87 m</td><td class=\"n\"><b>87 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3%</td><td class=\"n\"><b>3%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.8분</td><td class=\"n\"><b>1.8분</b></td></tr>",
+  "svg": "f3957b41c0e084dc"
+ },
+ {
+  "key": "hannam|1|plaza|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">80 m</td><td class=\"n\"><b>80 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">15%</td><td class=\"n\"><b>15%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.7분</td><td class=\"n\"><b>1.7분</b></td></tr>",
+  "svg": "aea3921d91f86722"
+ },
+ {
+  "key": "hannam|1|plaza|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">182 m</td><td class=\"n\"><b>209 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>37%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.8분</td><td class=\"n\"><b>4.4분</b></td></tr>",
+  "svg": "0790db83082604c6"
+ },
+ {
+  "key": "hannam|1|plaza|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">191 m</td><td class=\"n\"><b>294 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">12%</td><td class=\"n\"><b>42%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.0분</td><td class=\"n\"><b>6.1분</b></td></tr>",
+  "svg": "e1220d3a395b78e5"
+ },
+ {
+  "key": "hannam|1|plaza|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">284 m</td><td class=\"n\"><b>387 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">25%</td><td class=\"n\"><b>44%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.9분</td><td class=\"n\"><b>8.1분</b></td></tr>",
+  "svg": "e1f8a87077bc249a"
+ },
+ {
+  "key": "hannam|1|plaza|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">165 m</td><td class=\"n\"><b>165 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.8%</td><td class=\"n\"><b>2.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.4분</td><td class=\"n\"><b>3.4분</b></td></tr>",
+  "svg": "e4b5ea7f48418351"
+ },
+ {
+  "key": "hannam|1|plaza|plaza",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "abf0fb9e4873fce3"
+ },
+ {
+  "key": "hannam|2|gate|gate",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "67cdde84aae26f0a"
+ },
+ {
+  "key": "hannam|2|gate|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">128 m</td><td class=\"n\"><b>128 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.4%</td><td class=\"n\"><b>6.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "16995c888da52baa"
+ },
+ {
+  "key": "hannam|2|gate|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">280 m</td><td class=\"n\"><b>280 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">36%</td><td class=\"n\"><b>36%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.8분</td><td class=\"n\"><b>5.8분</b></td></tr>",
+  "svg": "aa0f73ef343e9a71"
+ },
+ {
+  "key": "hannam|2|gate|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">223 m</td><td class=\"n\"><b>409 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">54%</td><td class=\"n\"><b>37%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.6분</td><td class=\"n\"><b>8.5분</b></td></tr>",
+  "svg": "e671a18d6a409805"
+ },
+ {
+  "key": "hannam|2|gate|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">391 m</td><td class=\"n\"><b>494 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">37%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.1분</td><td class=\"n\"><b>10.3분</b></td></tr>",
+  "svg": "1dbe471521d650cb"
+ },
+ {
+  "key": "hannam|2|gate|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">484 m</td><td class=\"n\"><b>587 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">5개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">39%</td><td class=\"n\"><b>42%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">10.1분</td><td class=\"n\"><b>12.2분</b></td></tr>",
+  "svg": "b0ba46ece7874eff"
+ },
+ {
+  "key": "hannam|2|gate|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">365 m</td><td class=\"n\"><b>365 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.8%</td><td class=\"n\"><b>2.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.6분</td><td class=\"n\"><b>7.6분</b></td></tr>",
+  "svg": "47c0c684f47cb961"
+ },
+ {
+  "key": "hannam|2|gate|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">200 m</td><td class=\"n\"><b>200 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.1%</td><td class=\"n\"><b>2.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.2분</td><td class=\"n\"><b>4.2분</b></td></tr>",
+  "svg": "f854a7ad9e82708a"
+ },
+ {
+  "key": "hannam|2|main|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">128 m</td><td class=\"n\"><b>128 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.4%</td><td class=\"n\"><b>6.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "16995c888da52baa"
+ },
+ {
+  "key": "hannam|2|main|main",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "67cdde84aae26f0a"
+ },
+ {
+  "key": "hannam|2|main|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">167 m</td><td class=\"n\"><b>167 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>45%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.5분</td><td class=\"n\"><b>3.5분</b></td></tr>",
+  "svg": "5b9dab6b20d99449"
+ },
+ {
+  "key": "hannam|2|main|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">95 m</td><td class=\"n\"><b>296 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>43%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.0분</td><td class=\"n\"><b>6.2분</b></td></tr>",
+  "svg": "5526d69ef1d07278"
+ },
+ {
+  "key": "hannam|2|main|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">278 m</td><td class=\"n\"><b>381 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">43%</td><td class=\"n\"><b>46%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.8분</td><td class=\"n\"><b>7.9분</b></td></tr>",
+  "svg": "74cc24f4bf29ff9c"
+ },
+ {
+  "key": "hannam|2|main|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">371 m</td><td class=\"n\"><b>474 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>47%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.7분</td><td class=\"n\"><b>9.9분</b></td></tr>",
+  "svg": "966a7f92ef22e11f"
+ },
+ {
+  "key": "hannam|2|main|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">252 m</td><td class=\"n\"><b>252 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3%</td><td class=\"n\"><b>3%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">33%</td><td class=\"n\"><b>33%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.3분</td><td class=\"n\"><b>5.3분</b></td></tr>",
+  "svg": "461fb7c9f7d50fd8"
+ },
+ {
+  "key": "hannam|2|main|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">87 m</td><td class=\"n\"><b>87 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3%</td><td class=\"n\"><b>3%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.8분</td><td class=\"n\"><b>1.8분</b></td></tr>",
+  "svg": "ff7f306df61579fa"
+ },
+ {
+  "key": "hannam|2|lib|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">280 m</td><td class=\"n\"><b>280 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">36%</td><td class=\"n\"><b>36%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.8분</td><td class=\"n\"><b>5.8분</b></td></tr>",
+  "svg": "aa0f73ef343e9a71"
+ },
+ {
+  "key": "hannam|2|lib|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">167 m</td><td class=\"n\"><b>167 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>45%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.5분</td><td class=\"n\"><b>3.5분</b></td></tr>",
+  "svg": "5b9dab6b20d99449"
+ },
+ {
+  "key": "hannam|2|lib|lib",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "67cdde84aae26f0a"
+ },
+ {
+  "key": "hannam|2|lib|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">129 m</td><td class=\"n\"><b>129 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.5%</td><td class=\"n\"><b>3.5%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "ee84eb154676fb88"
+ },
+ {
+  "key": "hannam|2|lib|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">111 m</td><td class=\"n\"><b>289 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>64%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.3분</td><td class=\"n\"><b>6.0분</b></td></tr>",
+  "svg": "83f21768385cafb1"
+ },
+ {
+  "key": "hannam|2|lib|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">204 m</td><td class=\"n\"><b>382 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>61%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.3분</td><td class=\"n\"><b>8.0분</b></td></tr>",
+  "svg": "14a75b6160b629e9"
+ },
+ {
+  "key": "hannam|2|lib|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">160 m</td><td class=\"n\"><b>160 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">5.1%</td><td class=\"n\"><b>5.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.3분</td><td class=\"n\"><b>3.3분</b></td></tr>",
+  "svg": "566ead057892d53e"
+ },
+ {
+  "key": "hannam|2|lib|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">80 m</td><td class=\"n\"><b>80 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.7분</td><td class=\"n\"><b>1.7분</b></td></tr>",
+  "svg": "4b41901562d6462c"
+ },
+ {
+  "key": "hannam|2|stu|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">223 m</td><td class=\"n\"><b>409 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">54%</td><td class=\"n\"><b>37%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.6분</td><td class=\"n\"><b>8.5분</b></td></tr>",
+  "svg": "e671a18d6a409805"
+ },
+ {
+  "key": "hannam|2|stu|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">95 m</td><td class=\"n\"><b>296 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>43%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.0분</td><td class=\"n\"><b>6.2분</b></td></tr>",
+  "svg": "5526d69ef1d07278"
+ },
+ {
+  "key": "hannam|2|stu|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">129 m</td><td class=\"n\"><b>129 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.5%</td><td class=\"n\"><b>3.5%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "ee84eb154676fb88"
+ },
+ {
+  "key": "hannam|2|stu|stu",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "67cdde84aae26f0a"
+ },
+ {
+  "key": "hannam|2|stu|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">240 m</td><td class=\"n\"><b>418 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>57%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.0분</td><td class=\"n\"><b>8.7분</b></td></tr>",
+  "svg": "772fdeadfecb26fe"
+ },
+ {
+  "key": "hannam|2|stu|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">295 m</td><td class=\"n\"><b>511 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>6개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">70%</td><td class=\"n\"><b>56%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.1분</td><td class=\"n\"><b>10.6분</b></td></tr>",
+  "svg": "eea38bf2713beeb4"
+ },
+ {
+  "key": "hannam|2|stu|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">289 m</td><td class=\"n\"><b>289 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">5.1%</td><td class=\"n\"><b>5.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">51%</td><td class=\"n\"><b>51%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.0분</td><td class=\"n\"><b>6.0분</b></td></tr>",
+  "svg": "e5e3834df66254ac"
+ },
+ {
+  "key": "hannam|2|stu|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">182 m</td><td class=\"n\"><b>209 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>44%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.8분</td><td class=\"n\"><b>4.4분</b></td></tr>",
+  "svg": "b35582849f584e8e"
+ },
+ {
+  "key": "hannam|2|eng|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">391 m</td><td class=\"n\"><b>494 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">37%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.1분</td><td class=\"n\"><b>10.3분</b></td></tr>",
+  "svg": "1dbe471521d650cb"
+ },
+ {
+  "key": "hannam|2|eng|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">278 m</td><td class=\"n\"><b>381 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">43%</td><td class=\"n\"><b>46%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.8분</td><td class=\"n\"><b>7.9분</b></td></tr>",
+  "svg": "74cc24f4bf29ff9c"
+ },
+ {
+  "key": "hannam|2|eng|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">111 m</td><td class=\"n\"><b>289 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>64%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.3분</td><td class=\"n\"><b>6.0분</b></td></tr>",
+  "svg": "83f21768385cafb1"
+ },
+ {
+  "key": "hannam|2|eng|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">240 m</td><td class=\"n\"><b>418 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>57%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.0분</td><td class=\"n\"><b>8.7분</b></td></tr>",
+  "svg": "772fdeadfecb26fe"
+ },
+ {
+  "key": "hannam|2|eng|eng",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "67cdde84aae26f0a"
+ },
+ {
+  "key": "hannam|2|eng|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">93 m</td><td class=\"n\"><b>93 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">7.6%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.9분</td><td class=\"n\"><b>1.9분</b></td></tr>",
+  "svg": "a39d9caf303a4cbb"
+ },
+ {
+  "key": "hannam|2|eng|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">129 m</td><td class=\"n\"><b>129 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.9%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">70%</td><td class=\"n\"><b>70%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "e7c27d7644e37e27"
+ },
+ {
+  "key": "hannam|2|eng|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">191 m</td><td class=\"n\"><b>294 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">44%</td><td class=\"n\"><b>48%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.0분</td><td class=\"n\"><b>6.1분</b></td></tr>",
+  "svg": "805e1b6bd5fc5c7a"
+ },
+ {
+  "key": "hannam|2|dorm|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">484 m</td><td class=\"n\"><b>587 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">5개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">39%</td><td class=\"n\"><b>42%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">10.1분</td><td class=\"n\"><b>12.2분</b></td></tr>",
+  "svg": "b0ba46ece7874eff"
+ },
+ {
+  "key": "hannam|2|dorm|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">371 m</td><td class=\"n\"><b>474 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>47%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.7분</td><td class=\"n\"><b>9.9분</b></td></tr>",
+  "svg": "966a7f92ef22e11f"
+ },
+ {
+  "key": "hannam|2|dorm|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">204 m</td><td class=\"n\"><b>382 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>61%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.3분</td><td class=\"n\"><b>8.0분</b></td></tr>",
+  "svg": "14a75b6160b629e9"
+ },
+ {
+  "key": "hannam|2|dorm|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">295 m</td><td class=\"n\"><b>511 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>6개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">70%</td><td class=\"n\"><b>56%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.1분</td><td class=\"n\"><b>10.6분</b></td></tr>",
+  "svg": "eea38bf2713beeb4"
+ },
+ {
+  "key": "hannam|2|dorm|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">93 m</td><td class=\"n\"><b>93 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">7.6%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.9분</td><td class=\"n\"><b>1.9분</b></td></tr>",
+  "svg": "a39d9caf303a4cbb"
+ },
+ {
+  "key": "hannam|2|dorm|dorm",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "67cdde84aae26f0a"
+ },
+ {
+  "key": "hannam|2|dorm|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">222 m</td><td class=\"n\"><b>222 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">7.6%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">62%</td><td class=\"n\"><b>62%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.6분</td><td class=\"n\"><b>4.6분</b></td></tr>",
+  "svg": "7a3f6cc168dcfbd2"
+ },
+ {
+  "key": "hannam|2|dorm|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">284 m</td><td class=\"n\"><b>387 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">46%</td><td class=\"n\"><b>48%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.9분</td><td class=\"n\"><b>8.1분</b></td></tr>",
+  "svg": "dd0b9a36c279ddb3"
+ },
+ {
+  "key": "hannam|2|gym|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">365 m</td><td class=\"n\"><b>365 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.8%</td><td class=\"n\"><b>2.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.6분</td><td class=\"n\"><b>7.6분</b></td></tr>",
+  "svg": "47c0c684f47cb961"
+ },
+ {
+  "key": "hannam|2|gym|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">252 m</td><td class=\"n\"><b>252 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3%</td><td class=\"n\"><b>3%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">33%</td><td class=\"n\"><b>33%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.3분</td><td class=\"n\"><b>5.3분</b></td></tr>",
+  "svg": "461fb7c9f7d50fd8"
+ },
+ {
+  "key": "hannam|2|gym|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">160 m</td><td class=\"n\"><b>160 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">5.1%</td><td class=\"n\"><b>5.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.3분</td><td class=\"n\"><b>3.3분</b></td></tr>",
+  "svg": "566ead057892d53e"
+ },
+ {
+  "key": "hannam|2|gym|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">289 m</td><td class=\"n\"><b>289 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">5.1%</td><td class=\"n\"><b>5.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">51%</td><td class=\"n\"><b>51%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.0분</td><td class=\"n\"><b>6.0분</b></td></tr>",
+  "svg": "e5e3834df66254ac"
+ },
+ {
+  "key": "hannam|2|gym|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">129 m</td><td class=\"n\"><b>129 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.9%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">70%</td><td class=\"n\"><b>70%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.7분</td><td class=\"n\"><b>2.7분</b></td></tr>",
+  "svg": "e7c27d7644e37e27"
+ },
+ {
+  "key": "hannam|2|gym|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">222 m</td><td class=\"n\"><b>222 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">7.6%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">62%</td><td class=\"n\"><b>62%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.6분</td><td class=\"n\"><b>4.6분</b></td></tr>",
+  "svg": "7a3f6cc168dcfbd2"
+ },
+ {
+  "key": "hannam|2|gym|gym",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "67cdde84aae26f0a"
+ },
+ {
+  "key": "hannam|2|gym|plaza",
+  "rows": "<tr><td>거리</td><td class=\"n\">165 m</td><td class=\"n\"><b>165 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.8%</td><td class=\"n\"><b>2.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.4분</td><td class=\"n\"><b>3.4분</b></td></tr>",
+  "svg": "1f941870bbb6a80b"
+ },
+ {
+  "key": "hannam|2|plaza|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">200 m</td><td class=\"n\"><b>200 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.1%</td><td class=\"n\"><b>2.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.2분</td><td class=\"n\"><b>4.2분</b></td></tr>",
+  "svg": "f854a7ad9e82708a"
+ },
+ {
+  "key": "hannam|2|plaza|main",
+  "rows": "<tr><td>거리</td><td class=\"n\">87 m</td><td class=\"n\"><b>87 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3%</td><td class=\"n\"><b>3%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.8분</td><td class=\"n\"><b>1.8분</b></td></tr>",
+  "svg": "ff7f306df61579fa"
+ },
+ {
+  "key": "hannam|2|plaza|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">80 m</td><td class=\"n\"><b>80 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.2%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">1.7분</td><td class=\"n\"><b>1.7분</b></td></tr>",
+  "svg": "4b41901562d6462c"
+ },
+ {
+  "key": "hannam|2|plaza|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">182 m</td><td class=\"n\"><b>209 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.8%</td><td class=\"n\"><b>4.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>44%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.8분</td><td class=\"n\"><b>4.4분</b></td></tr>",
+  "svg": "b35582849f584e8e"
+ },
+ {
+  "key": "hannam|2|plaza|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">191 m</td><td class=\"n\"><b>294 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>6.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">44%</td><td class=\"n\"><b>48%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.0분</td><td class=\"n\"><b>6.1분</b></td></tr>",
+  "svg": "805e1b6bd5fc5c7a"
+ },
+ {
+  "key": "hannam|2|plaza|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">284 m</td><td class=\"n\"><b>387 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">10.5%</td><td class=\"n\"><b>7.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">46%</td><td class=\"n\"><b>48%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.9분</td><td class=\"n\"><b>8.1분</b></td></tr>",
+  "svg": "dd0b9a36c279ddb3"
+ },
+ {
+  "key": "hannam|2|plaza|gym",
+  "rows": "<tr><td>거리</td><td class=\"n\">165 m</td><td class=\"n\"><b>165 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.8%</td><td class=\"n\"><b>2.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.4분</td><td class=\"n\"><b>3.4분</b></td></tr>",
+  "svg": "1f941870bbb6a80b"
+ },
+ {
+  "key": "hannam|2|plaza|plaza",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "67cdde84aae26f0a"
+ },
+ {
+  "key": "konkuk|0|gate|gate",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "ce01d3f05db345d8"
+ },
+ {
+  "key": "konkuk|0|gate|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">119 m</td><td class=\"n\"><b>119 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.4%</td><td class=\"n\"><b>2.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.5분</td><td class=\"n\"><b>2.5분</b></td></tr>",
+  "svg": "1713c3d9f004bac4"
+ },
+ {
+  "key": "konkuk|0|gate|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">241 m</td><td class=\"n\"><b>241 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">55%</td><td class=\"n\"><b>55%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.0분</td><td class=\"n\"><b>5.0분</b></td></tr>",
+  "svg": "88d1ab52951e3ff2"
+ },
+ {
+  "key": "konkuk|0|gate|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">246 m</td><td class=\"n\"><b>246 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.6%</td><td class=\"n\"><b>1.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">15%</td><td class=\"n\"><b>15%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.1분</td><td class=\"n\"><b>5.1분</b></td></tr>",
+  "svg": "7bc3ba110e6f74ec"
+ },
+ {
+  "key": "konkuk|0|gate|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">390 m</td><td class=\"n\"><b>390 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.9%</td><td class=\"n\"><b>1.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">17%</td><td class=\"n\"><b>17%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.1분</td><td class=\"n\"><b>8.1분</b></td></tr>",
+  "svg": "11c473d86b705fa1"
+ },
+ {
+  "key": "konkuk|0|gate|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">568 m</td><td class=\"n\"><b>568 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">18%</td><td class=\"n\"><b>18%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">11.8분</td><td class=\"n\"><b>11.8분</b></td></tr>",
+  "svg": "e6ba2921623f4240"
+ },
+ {
+  "key": "konkuk|0|gate|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">489 m</td><td class=\"n\"><b>489 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">62%</td><td class=\"n\"><b>62%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">10.2분</td><td class=\"n\"><b>10.2분</b></td></tr>",
+  "svg": "dbb3573c9df05d04"
+ },
+ {
+  "key": "konkuk|0|gate|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">380 m</td><td class=\"n\"><b>380 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">61%</td><td class=\"n\"><b>61%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.9분</td><td class=\"n\"><b>7.9분</b></td></tr>",
+  "svg": "b030e6e88f77b16b"
+ },
+ {
+  "key": "konkuk|0|mill|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">119 m</td><td class=\"n\"><b>119 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.4%</td><td class=\"n\"><b>2.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.5분</td><td class=\"n\"><b>2.5분</b></td></tr>",
+  "svg": "1713c3d9f004bac4"
+ },
+ {
+  "key": "konkuk|0|mill|mill",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "ce01d3f05db345d8"
+ },
+ {
+  "key": "konkuk|0|mill|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">122 m</td><td class=\"n\"><b>122 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.5분</td><td class=\"n\"><b>2.5분</b></td></tr>",
+  "svg": "5771ed7a73d0688f"
+ },
+ {
+  "key": "konkuk|0|mill|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">159 m</td><td class=\"n\"><b>159 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.2%</td><td class=\"n\"><b>2.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.3분</td><td class=\"n\"><b>3.3분</b></td></tr>",
+  "svg": "f463090800d6701f"
+ },
+ {
+  "key": "konkuk|0|mill|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">303 m</td><td class=\"n\"><b>303 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.2%</td><td class=\"n\"><b>2.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">25%</td><td class=\"n\"><b>25%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.3분</td><td class=\"n\"><b>6.3분</b></td></tr>",
+  "svg": "e6485e367e557504"
+ },
+ {
+  "key": "konkuk|0|mill|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">471 m</td><td class=\"n\"><b>481 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">62%</td><td class=\"n\"><b>23%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">9.8분</td><td class=\"n\"><b>10.0분</b></td></tr>",
+  "svg": "71c2086e0ea06dae"
+ },
+ {
+  "key": "konkuk|0|mill|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">370 m</td><td class=\"n\"><b>370 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">65%</td><td class=\"n\"><b>65%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.7분</td><td class=\"n\"><b>7.7분</b></td></tr>",
+  "svg": "0f7fe8e2cf360420"
+ },
+ {
+  "key": "konkuk|0|mill|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">261 m</td><td class=\"n\"><b>261 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">65%</td><td class=\"n\"><b>65%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.4분</td><td class=\"n\"><b>5.4분</b></td></tr>",
+  "svg": "5de2635501c4a730"
+ },
+ {
+  "key": "konkuk|0|lib|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">241 m</td><td class=\"n\"><b>241 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">55%</td><td class=\"n\"><b>55%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.0분</td><td class=\"n\"><b>5.0분</b></td></tr>",
+  "svg": "88d1ab52951e3ff2"
+ },
+ {
+  "key": "konkuk|0|lib|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">122 m</td><td class=\"n\"><b>122 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.5분</td><td class=\"n\"><b>2.5분</b></td></tr>",
+  "svg": "5771ed7a73d0688f"
+ },
+ {
+  "key": "konkuk|0|lib|lib",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "ce01d3f05db345d8"
+ },
+ {
+  "key": "konkuk|0|lib|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">281 m</td><td class=\"n\"><b>281 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">43%</td><td class=\"n\"><b>43%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.9분</td><td class=\"n\"><b>5.9분</b></td></tr>",
+  "svg": "7017cef5d05665f7"
+ },
+ {
+  "key": "konkuk|0|lib|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">425 m</td><td class=\"n\"><b>425 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">35%</td><td class=\"n\"><b>35%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.9분</td><td class=\"n\"><b>8.9분</b></td></tr>",
+  "svg": "f98174a7d85ae542"
+ },
+ {
+  "key": "konkuk|0|lib|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">349 m</td><td class=\"n\"><b>603 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">63%</td><td class=\"n\"><b>31%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.3분</td><td class=\"n\"><b>12.6분</b></td></tr>",
+  "svg": "c057243d44178cdf"
+ },
+ {
+  "key": "konkuk|0|lib|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">248 m</td><td class=\"n\"><b>248 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">68%</td><td class=\"n\"><b>68%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.2분</td><td class=\"n\"><b>5.2분</b></td></tr>",
+  "svg": "a8cb5a861e40c127"
+ },
+ {
+  "key": "konkuk|0|lib|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">139 m</td><td class=\"n\"><b>139 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.9%</td><td class=\"n\"><b>2.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">70%</td><td class=\"n\"><b>70%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.9분</td><td class=\"n\"><b>2.9분</b></td></tr>",
+  "svg": "bbffbc49b4c82d0d"
+ },
+ {
+  "key": "konkuk|0|stu|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">246 m</td><td class=\"n\"><b>246 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.6%</td><td class=\"n\"><b>1.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">15%</td><td class=\"n\"><b>15%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.1분</td><td class=\"n\"><b>5.1분</b></td></tr>",
+  "svg": "7bc3ba110e6f74ec"
+ },
+ {
+  "key": "konkuk|0|stu|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">159 m</td><td class=\"n\"><b>159 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.2%</td><td class=\"n\"><b>2.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.3분</td><td class=\"n\"><b>3.3분</b></td></tr>",
+  "svg": "f463090800d6701f"
+ },
+ {
+  "key": "konkuk|0|stu|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">281 m</td><td class=\"n\"><b>281 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">43%</td><td class=\"n\"><b>43%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.9분</td><td class=\"n\"><b>5.9분</b></td></tr>",
+  "svg": "7017cef5d05665f7"
+ },
+ {
+  "key": "konkuk|0|stu|stu",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "ce01d3f05db345d8"
+ },
+ {
+  "key": "konkuk|0|stu|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">144 m</td><td class=\"n\"><b>144 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.9%</td><td class=\"n\"><b>1.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.0분</td><td class=\"n\"><b>3.0분</b></td></tr>",
+  "svg": "a42484c8cb374ac4"
+ },
+ {
+  "key": "konkuk|0|stu|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">322 m</td><td class=\"n\"><b>322 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.7분</td><td class=\"n\"><b>6.7분</b></td></tr>",
+  "svg": "357841bdc93940d6"
+ },
+ {
+  "key": "konkuk|0|stu|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">301 m</td><td class=\"n\"><b>301 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">36%</td><td class=\"n\"><b>36%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.3분</td><td class=\"n\"><b>6.3분</b></td></tr>",
+  "svg": "cb6554e70abf7827"
+ },
+ {
+  "key": "konkuk|0|stu|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">192 m</td><td class=\"n\"><b>192 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.1%</td><td class=\"n\"><b>3.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.0분</td><td class=\"n\"><b>4.0분</b></td></tr>",
+  "svg": "eaf66a5828ca07f5"
+ },
+ {
+  "key": "konkuk|0|eng|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">390 m</td><td class=\"n\"><b>390 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.9%</td><td class=\"n\"><b>1.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">17%</td><td class=\"n\"><b>17%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.1분</td><td class=\"n\"><b>8.1분</b></td></tr>",
+  "svg": "11c473d86b705fa1"
+ },
+ {
+  "key": "konkuk|0|eng|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">303 m</td><td class=\"n\"><b>303 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.2%</td><td class=\"n\"><b>2.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">25%</td><td class=\"n\"><b>25%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.3분</td><td class=\"n\"><b>6.3분</b></td></tr>",
+  "svg": "e6485e367e557504"
+ },
+ {
+  "key": "konkuk|0|eng|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">425 m</td><td class=\"n\"><b>425 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">35%</td><td class=\"n\"><b>35%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.9분</td><td class=\"n\"><b>8.9분</b></td></tr>",
+  "svg": "f98174a7d85ae542"
+ },
+ {
+  "key": "konkuk|0|eng|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">144 m</td><td class=\"n\"><b>144 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.9%</td><td class=\"n\"><b>1.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.0분</td><td class=\"n\"><b>3.0분</b></td></tr>",
+  "svg": "a42484c8cb374ac4"
+ },
+ {
+  "key": "konkuk|0|eng|eng",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "ce01d3f05db345d8"
+ },
+ {
+  "key": "konkuk|0|eng|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">178 m</td><td class=\"n\"><b>178 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.7분</td><td class=\"n\"><b>3.7분</b></td></tr>",
+  "svg": "8d1f27f133245452"
+ },
+ {
+  "key": "konkuk|0|eng|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">201 m</td><td class=\"n\"><b>445 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>31%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.2분</td><td class=\"n\"><b>9.3분</b></td></tr>",
+  "svg": "a67377fe522bdc88"
+ },
+ {
+  "key": "konkuk|0|eng|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">310 m</td><td class=\"n\"><b>336 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>3.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">49%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.5분</td><td class=\"n\"><b>7.0분</b></td></tr>",
+  "svg": "80c3d386101e1e1f"
+ },
+ {
+  "key": "konkuk|0|dorm|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">568 m</td><td class=\"n\"><b>568 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">18%</td><td class=\"n\"><b>18%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">11.8분</td><td class=\"n\"><b>11.8분</b></td></tr>",
+  "svg": "e6ba2921623f4240"
+ },
+ {
+  "key": "konkuk|0|dorm|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">471 m</td><td class=\"n\"><b>481 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">62%</td><td class=\"n\"><b>23%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">9.8분</td><td class=\"n\"><b>10.0분</b></td></tr>",
+  "svg": "71c2086e0ea06dae"
+ },
+ {
+  "key": "konkuk|0|dorm|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">349 m</td><td class=\"n\"><b>603 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">63%</td><td class=\"n\"><b>31%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.3분</td><td class=\"n\"><b>12.6분</b></td></tr>",
+  "svg": "c057243d44178cdf"
+ },
+ {
+  "key": "konkuk|0|dorm|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">322 m</td><td class=\"n\"><b>322 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.7분</td><td class=\"n\"><b>6.7분</b></td></tr>",
+  "svg": "357841bdc93940d6"
+ },
+ {
+  "key": "konkuk|0|dorm|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">178 m</td><td class=\"n\"><b>178 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.7분</td><td class=\"n\"><b>3.7분</b></td></tr>",
+  "svg": "8d1f27f133245452"
+ },
+ {
+  "key": "konkuk|0|dorm|dorm",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "ce01d3f05db345d8"
+ },
+ {
+  "key": "konkuk|0|dorm|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">101 m</td><td class=\"n\"><b>623 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>6개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>28%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.1분</td><td class=\"n\"><b>13.0분</b></td></tr>",
+  "svg": "0c119680143cc4fd"
+ },
+ {
+  "key": "konkuk|0|dorm|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">210 m</td><td class=\"n\"><b>514 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">58%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.4분</td><td class=\"n\"><b>10.7분</b></td></tr>",
+  "svg": "bc29353566046991"
+ },
+ {
+  "key": "konkuk|0|art|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">489 m</td><td class=\"n\"><b>489 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">62%</td><td class=\"n\"><b>62%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">10.2분</td><td class=\"n\"><b>10.2분</b></td></tr>",
+  "svg": "dbb3573c9df05d04"
+ },
+ {
+  "key": "konkuk|0|art|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">370 m</td><td class=\"n\"><b>370 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">65%</td><td class=\"n\"><b>65%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.7분</td><td class=\"n\"><b>7.7분</b></td></tr>",
+  "svg": "0f7fe8e2cf360420"
+ },
+ {
+  "key": "konkuk|0|art|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">248 m</td><td class=\"n\"><b>248 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">68%</td><td class=\"n\"><b>68%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.2분</td><td class=\"n\"><b>5.2분</b></td></tr>",
+  "svg": "a8cb5a861e40c127"
+ },
+ {
+  "key": "konkuk|0|art|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">301 m</td><td class=\"n\"><b>301 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">36%</td><td class=\"n\"><b>36%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.3분</td><td class=\"n\"><b>6.3분</b></td></tr>",
+  "svg": "cb6554e70abf7827"
+ },
+ {
+  "key": "konkuk|0|art|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">201 m</td><td class=\"n\"><b>445 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>31%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.2분</td><td class=\"n\"><b>9.3분</b></td></tr>",
+  "svg": "a67377fe522bdc88"
+ },
+ {
+  "key": "konkuk|0|art|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">101 m</td><td class=\"n\"><b>623 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>6개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>28%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.1분</td><td class=\"n\"><b>13.0분</b></td></tr>",
+  "svg": "0c119680143cc4fd"
+ },
+ {
+  "key": "konkuk|0|art|art",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "ce01d3f05db345d8"
+ },
+ {
+  "key": "konkuk|0|art|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">109 m</td><td class=\"n\"><b>109 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">65%</td><td class=\"n\"><b>65%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.3분</td><td class=\"n\"><b>2.3분</b></td></tr>",
+  "svg": "a2be1d6e329c7a70"
+ },
+ {
+  "key": "konkuk|0|lake|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">380 m</td><td class=\"n\"><b>380 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">61%</td><td class=\"n\"><b>61%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.9분</td><td class=\"n\"><b>7.9분</b></td></tr>",
+  "svg": "b030e6e88f77b16b"
+ },
+ {
+  "key": "konkuk|0|lake|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">261 m</td><td class=\"n\"><b>261 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">65%</td><td class=\"n\"><b>65%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.4분</td><td class=\"n\"><b>5.4분</b></td></tr>",
+  "svg": "5de2635501c4a730"
+ },
+ {
+  "key": "konkuk|0|lake|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">139 m</td><td class=\"n\"><b>139 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.9%</td><td class=\"n\"><b>2.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">70%</td><td class=\"n\"><b>70%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.9분</td><td class=\"n\"><b>2.9분</b></td></tr>",
+  "svg": "bbffbc49b4c82d0d"
+ },
+ {
+  "key": "konkuk|0|lake|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">192 m</td><td class=\"n\"><b>192 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.1%</td><td class=\"n\"><b>3.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.0분</td><td class=\"n\"><b>4.0분</b></td></tr>",
+  "svg": "eaf66a5828ca07f5"
+ },
+ {
+  "key": "konkuk|0|lake|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">310 m</td><td class=\"n\"><b>336 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>3.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">49%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.5분</td><td class=\"n\"><b>7.0분</b></td></tr>",
+  "svg": "80c3d386101e1e1f"
+ },
+ {
+  "key": "konkuk|0|lake|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">210 m</td><td class=\"n\"><b>514 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">58%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.4분</td><td class=\"n\"><b>10.7분</b></td></tr>",
+  "svg": "bc29353566046991"
+ },
+ {
+  "key": "konkuk|0|lake|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">109 m</td><td class=\"n\"><b>109 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">65%</td><td class=\"n\"><b>65%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.3분</td><td class=\"n\"><b>2.3분</b></td></tr>",
+  "svg": "a2be1d6e329c7a70"
+ },
+ {
+  "key": "konkuk|0|lake|lake",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "ce01d3f05db345d8"
+ },
+ {
+  "key": "konkuk|1|gate|gate",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e01b620ac1e5d780"
+ },
+ {
+  "key": "konkuk|1|gate|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">119 m</td><td class=\"n\"><b>119 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.4%</td><td class=\"n\"><b>2.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.5분</td><td class=\"n\"><b>2.5분</b></td></tr>",
+  "svg": "3c5b83d435f9e02e"
+ },
+ {
+  "key": "konkuk|1|gate|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">241 m</td><td class=\"n\"><b>241 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">35%</td><td class=\"n\"><b>35%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.0분</td><td class=\"n\"><b>5.0분</b></td></tr>",
+  "svg": "6d99e42ac50e4ab8"
+ },
+ {
+  "key": "konkuk|1|gate|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">246 m</td><td class=\"n\"><b>246 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.6%</td><td class=\"n\"><b>1.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">5%</td><td class=\"n\"><b>5%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.1분</td><td class=\"n\"><b>5.1분</b></td></tr>",
+  "svg": "fc079703e7671500"
+ },
+ {
+  "key": "konkuk|1|gate|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">390 m</td><td class=\"n\"><b>390 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.9%</td><td class=\"n\"><b>1.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">7%</td><td class=\"n\"><b>7%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.1분</td><td class=\"n\"><b>8.1분</b></td></tr>",
+  "svg": "9fbb9f361d3e98dc"
+ },
+ {
+  "key": "konkuk|1|gate|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">568 m</td><td class=\"n\"><b>568 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">8%</td><td class=\"n\"><b>8%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">11.8분</td><td class=\"n\"><b>11.8분</b></td></tr>",
+  "svg": "40ebeb74a52fb4f2"
+ },
+ {
+  "key": "konkuk|1|gate|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">489 m</td><td class=\"n\"><b>489 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>45%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">10.2분</td><td class=\"n\"><b>10.2분</b></td></tr>",
+  "svg": "a80a5cca4a991340"
+ },
+ {
+  "key": "konkuk|1|gate|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">380 m</td><td class=\"n\"><b>380 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">44%</td><td class=\"n\"><b>44%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.9분</td><td class=\"n\"><b>7.9분</b></td></tr>",
+  "svg": "228016be81a2ec1c"
+ },
+ {
+  "key": "konkuk|1|mill|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">119 m</td><td class=\"n\"><b>119 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.4%</td><td class=\"n\"><b>2.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.5분</td><td class=\"n\"><b>2.5분</b></td></tr>",
+  "svg": "3c5b83d435f9e02e"
+ },
+ {
+  "key": "konkuk|1|mill|mill",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e01b620ac1e5d780"
+ },
+ {
+  "key": "konkuk|1|mill|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">122 m</td><td class=\"n\"><b>122 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.5분</td><td class=\"n\"><b>2.5분</b></td></tr>",
+  "svg": "897c56b47311fa6a"
+ },
+ {
+  "key": "konkuk|1|mill|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">159 m</td><td class=\"n\"><b>159 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.2%</td><td class=\"n\"><b>2.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">15%</td><td class=\"n\"><b>15%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.3분</td><td class=\"n\"><b>3.3분</b></td></tr>",
+  "svg": "62d925bdd5eb9fdf"
+ },
+ {
+  "key": "konkuk|1|mill|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">303 m</td><td class=\"n\"><b>303 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.2%</td><td class=\"n\"><b>2.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">13%</td><td class=\"n\"><b>13%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.3분</td><td class=\"n\"><b>6.3분</b></td></tr>",
+  "svg": "476df80d73a4a2ce"
+ },
+ {
+  "key": "konkuk|1|mill|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">471 m</td><td class=\"n\"><b>481 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">46%</td><td class=\"n\"><b>12%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">9.8분</td><td class=\"n\"><b>10.0분</b></td></tr>",
+  "svg": "07e2ef68e8269f4b"
+ },
+ {
+  "key": "konkuk|1|mill|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">370 m</td><td class=\"n\"><b>370 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.7분</td><td class=\"n\"><b>7.7분</b></td></tr>",
+  "svg": "aebbff37c8cc6456"
+ },
+ {
+  "key": "konkuk|1|mill|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">261 m</td><td class=\"n\"><b>261 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">51%</td><td class=\"n\"><b>51%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.4분</td><td class=\"n\"><b>5.4분</b></td></tr>",
+  "svg": "1f8cb7002b1fa5a4"
+ },
+ {
+  "key": "konkuk|1|lib|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">241 m</td><td class=\"n\"><b>241 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">35%</td><td class=\"n\"><b>35%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.0분</td><td class=\"n\"><b>5.0분</b></td></tr>",
+  "svg": "6d99e42ac50e4ab8"
+ },
+ {
+  "key": "konkuk|1|lib|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">122 m</td><td class=\"n\"><b>122 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.5분</td><td class=\"n\"><b>2.5분</b></td></tr>",
+  "svg": "897c56b47311fa6a"
+ },
+ {
+  "key": "konkuk|1|lib|lib",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e01b620ac1e5d780"
+ },
+ {
+  "key": "konkuk|1|lib|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">281 m</td><td class=\"n\"><b>281 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">26%</td><td class=\"n\"><b>26%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.9분</td><td class=\"n\"><b>5.9분</b></td></tr>",
+  "svg": "2832df6d91aed2a7"
+ },
+ {
+  "key": "konkuk|1|lib|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">425 m</td><td class=\"n\"><b>425 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.9분</td><td class=\"n\"><b>8.9분</b></td></tr>",
+  "svg": "df9c08b884ea0cd9"
+ },
+ {
+  "key": "konkuk|1|lib|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">349 m</td><td class=\"n\"><b>603 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">48%</td><td class=\"n\"><b>17%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.3분</td><td class=\"n\"><b>12.6분</b></td></tr>",
+  "svg": "2d457938012b8931"
+ },
+ {
+  "key": "konkuk|1|lib|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">248 m</td><td class=\"n\"><b>248 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">56%</td><td class=\"n\"><b>56%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.2분</td><td class=\"n\"><b>5.2분</b></td></tr>",
+  "svg": "ca6c4a0464f90178"
+ },
+ {
+  "key": "konkuk|1|lib|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">139 m</td><td class=\"n\"><b>139 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.9%</td><td class=\"n\"><b>2.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.9분</td><td class=\"n\"><b>2.9분</b></td></tr>",
+  "svg": "1751b289a9200ac8"
+ },
+ {
+  "key": "konkuk|1|stu|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">246 m</td><td class=\"n\"><b>246 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.6%</td><td class=\"n\"><b>1.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">5%</td><td class=\"n\"><b>5%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.1분</td><td class=\"n\"><b>5.1분</b></td></tr>",
+  "svg": "fc079703e7671500"
+ },
+ {
+  "key": "konkuk|1|stu|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">159 m</td><td class=\"n\"><b>159 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.2%</td><td class=\"n\"><b>2.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">15%</td><td class=\"n\"><b>15%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.3분</td><td class=\"n\"><b>3.3분</b></td></tr>",
+  "svg": "62d925bdd5eb9fdf"
+ },
+ {
+  "key": "konkuk|1|stu|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">281 m</td><td class=\"n\"><b>281 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">26%</td><td class=\"n\"><b>26%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.9분</td><td class=\"n\"><b>5.9분</b></td></tr>",
+  "svg": "2832df6d91aed2a7"
+ },
+ {
+  "key": "konkuk|1|stu|stu",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e01b620ac1e5d780"
+ },
+ {
+  "key": "konkuk|1|stu|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">144 m</td><td class=\"n\"><b>144 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.9%</td><td class=\"n\"><b>1.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">10%</td><td class=\"n\"><b>10%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.0분</td><td class=\"n\"><b>3.0분</b></td></tr>",
+  "svg": "952a6000fa398299"
+ },
+ {
+  "key": "konkuk|1|stu|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">322 m</td><td class=\"n\"><b>322 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">10%</td><td class=\"n\"><b>10%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.7분</td><td class=\"n\"><b>6.7분</b></td></tr>",
+  "svg": "b59ac1f758efb389"
+ },
+ {
+  "key": "konkuk|1|stu|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">301 m</td><td class=\"n\"><b>301 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">24%</td><td class=\"n\"><b>24%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.3분</td><td class=\"n\"><b>6.3분</b></td></tr>",
+  "svg": "044d52e8a95e6658"
+ },
+ {
+  "key": "konkuk|1|stu|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">192 m</td><td class=\"n\"><b>192 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.1%</td><td class=\"n\"><b>3.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">10%</td><td class=\"n\"><b>10%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.0분</td><td class=\"n\"><b>4.0분</b></td></tr>",
+  "svg": "170cf19f920042d2"
+ },
+ {
+  "key": "konkuk|1|eng|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">390 m</td><td class=\"n\"><b>390 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.9%</td><td class=\"n\"><b>1.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">7%</td><td class=\"n\"><b>7%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.1분</td><td class=\"n\"><b>8.1분</b></td></tr>",
+  "svg": "9fbb9f361d3e98dc"
+ },
+ {
+  "key": "konkuk|1|eng|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">303 m</td><td class=\"n\"><b>303 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.2%</td><td class=\"n\"><b>2.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">13%</td><td class=\"n\"><b>13%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.3분</td><td class=\"n\"><b>6.3분</b></td></tr>",
+  "svg": "476df80d73a4a2ce"
+ },
+ {
+  "key": "konkuk|1|eng|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">425 m</td><td class=\"n\"><b>425 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.9분</td><td class=\"n\"><b>8.9분</b></td></tr>",
+  "svg": "df9c08b884ea0cd9"
+ },
+ {
+  "key": "konkuk|1|eng|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">144 m</td><td class=\"n\"><b>144 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.9%</td><td class=\"n\"><b>1.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">10%</td><td class=\"n\"><b>10%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.0분</td><td class=\"n\"><b>3.0분</b></td></tr>",
+  "svg": "952a6000fa398299"
+ },
+ {
+  "key": "konkuk|1|eng|eng",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e01b620ac1e5d780"
+ },
+ {
+  "key": "konkuk|1|eng|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">178 m</td><td class=\"n\"><b>178 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">10%</td><td class=\"n\"><b>10%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.7분</td><td class=\"n\"><b>3.7분</b></td></tr>",
+  "svg": "ec2067ca62cb7c99"
+ },
+ {
+  "key": "konkuk|1|eng|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">201 m</td><td class=\"n\"><b>445 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.2분</td><td class=\"n\"><b>9.3분</b></td></tr>",
+  "svg": "e521f545e1c43262"
+ },
+ {
+  "key": "konkuk|1|eng|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">310 m</td><td class=\"n\"><b>336 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>3.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">37%</td><td class=\"n\"><b>10%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.5분</td><td class=\"n\"><b>7.0분</b></td></tr>",
+  "svg": "39b0fdbe3600248a"
+ },
+ {
+  "key": "konkuk|1|dorm|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">568 m</td><td class=\"n\"><b>568 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">8%</td><td class=\"n\"><b>8%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">11.8분</td><td class=\"n\"><b>11.8분</b></td></tr>",
+  "svg": "40ebeb74a52fb4f2"
+ },
+ {
+  "key": "konkuk|1|dorm|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">471 m</td><td class=\"n\"><b>481 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">46%</td><td class=\"n\"><b>12%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">9.8분</td><td class=\"n\"><b>10.0분</b></td></tr>",
+  "svg": "07e2ef68e8269f4b"
+ },
+ {
+  "key": "konkuk|1|dorm|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">349 m</td><td class=\"n\"><b>603 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">48%</td><td class=\"n\"><b>17%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.3분</td><td class=\"n\"><b>12.6분</b></td></tr>",
+  "svg": "2d457938012b8931"
+ },
+ {
+  "key": "konkuk|1|dorm|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">322 m</td><td class=\"n\"><b>322 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">10%</td><td class=\"n\"><b>10%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.7분</td><td class=\"n\"><b>6.7분</b></td></tr>",
+  "svg": "b59ac1f758efb389"
+ },
+ {
+  "key": "konkuk|1|dorm|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">178 m</td><td class=\"n\"><b>178 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">10%</td><td class=\"n\"><b>10%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.7분</td><td class=\"n\"><b>3.7분</b></td></tr>",
+  "svg": "ec2067ca62cb7c99"
+ },
+ {
+  "key": "konkuk|1|dorm|dorm",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e01b620ac1e5d780"
+ },
+ {
+  "key": "konkuk|1|dorm|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">101 m</td><td class=\"n\"><b>623 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>6개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>17%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.1분</td><td class=\"n\"><b>13.0분</b></td></tr>",
+  "svg": "43c40213a4938eee"
+ },
+ {
+  "key": "konkuk|1|dorm|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">210 m</td><td class=\"n\"><b>514 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>10%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.4분</td><td class=\"n\"><b>10.7분</b></td></tr>",
+  "svg": "f0dc828c0467e835"
+ },
+ {
+  "key": "konkuk|1|art|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">489 m</td><td class=\"n\"><b>489 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>45%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">10.2분</td><td class=\"n\"><b>10.2분</b></td></tr>",
+  "svg": "a80a5cca4a991340"
+ },
+ {
+  "key": "konkuk|1|art|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">370 m</td><td class=\"n\"><b>370 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.7분</td><td class=\"n\"><b>7.7분</b></td></tr>",
+  "svg": "aebbff37c8cc6456"
+ },
+ {
+  "key": "konkuk|1|art|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">248 m</td><td class=\"n\"><b>248 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">56%</td><td class=\"n\"><b>56%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.2분</td><td class=\"n\"><b>5.2분</b></td></tr>",
+  "svg": "ca6c4a0464f90178"
+ },
+ {
+  "key": "konkuk|1|art|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">301 m</td><td class=\"n\"><b>301 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">24%</td><td class=\"n\"><b>24%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.3분</td><td class=\"n\"><b>6.3분</b></td></tr>",
+  "svg": "044d52e8a95e6658"
+ },
+ {
+  "key": "konkuk|1|art|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">201 m</td><td class=\"n\"><b>445 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.2분</td><td class=\"n\"><b>9.3분</b></td></tr>",
+  "svg": "e521f545e1c43262"
+ },
+ {
+  "key": "konkuk|1|art|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">101 m</td><td class=\"n\"><b>623 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>6개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>17%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.1분</td><td class=\"n\"><b>13.0분</b></td></tr>",
+  "svg": "43c40213a4938eee"
+ },
+ {
+  "key": "konkuk|1|art|art",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e01b620ac1e5d780"
+ },
+ {
+  "key": "konkuk|1|art|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">109 m</td><td class=\"n\"><b>109 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.3분</td><td class=\"n\"><b>2.3분</b></td></tr>",
+  "svg": "69a8ce9130340686"
+ },
+ {
+  "key": "konkuk|1|lake|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">380 m</td><td class=\"n\"><b>380 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">44%</td><td class=\"n\"><b>44%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.9분</td><td class=\"n\"><b>7.9분</b></td></tr>",
+  "svg": "228016be81a2ec1c"
+ },
+ {
+  "key": "konkuk|1|lake|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">261 m</td><td class=\"n\"><b>261 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">51%</td><td class=\"n\"><b>51%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.4분</td><td class=\"n\"><b>5.4분</b></td></tr>",
+  "svg": "1f8cb7002b1fa5a4"
+ },
+ {
+  "key": "konkuk|1|lake|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">139 m</td><td class=\"n\"><b>139 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.9%</td><td class=\"n\"><b>2.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.9분</td><td class=\"n\"><b>2.9분</b></td></tr>",
+  "svg": "1751b289a9200ac8"
+ },
+ {
+  "key": "konkuk|1|lake|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">192 m</td><td class=\"n\"><b>192 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.1%</td><td class=\"n\"><b>3.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">10%</td><td class=\"n\"><b>10%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.0분</td><td class=\"n\"><b>4.0분</b></td></tr>",
+  "svg": "170cf19f920042d2"
+ },
+ {
+  "key": "konkuk|1|lake|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">310 m</td><td class=\"n\"><b>336 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>3.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">37%</td><td class=\"n\"><b>10%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.5분</td><td class=\"n\"><b>7.0분</b></td></tr>",
+  "svg": "39b0fdbe3600248a"
+ },
+ {
+  "key": "konkuk|1|lake|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">210 m</td><td class=\"n\"><b>514 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>10%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.4분</td><td class=\"n\"><b>10.7분</b></td></tr>",
+  "svg": "f0dc828c0467e835"
+ },
+ {
+  "key": "konkuk|1|lake|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">109 m</td><td class=\"n\"><b>109 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.3분</td><td class=\"n\"><b>2.3분</b></td></tr>",
+  "svg": "69a8ce9130340686"
+ },
+ {
+  "key": "konkuk|1|lake|lake",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "e01b620ac1e5d780"
+ },
+ {
+  "key": "konkuk|2|gate|gate",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "9b1ff951830b5c5a"
+ },
+ {
+  "key": "konkuk|2|gate|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">119 m</td><td class=\"n\"><b>119 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.4%</td><td class=\"n\"><b>2.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.5분</td><td class=\"n\"><b>2.5분</b></td></tr>",
+  "svg": "3e539bbf3539d71e"
+ },
+ {
+  "key": "konkuk|2|gate|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">241 m</td><td class=\"n\"><b>241 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>45%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.0분</td><td class=\"n\"><b>5.0분</b></td></tr>",
+  "svg": "48ec53b85ad8f179"
+ },
+ {
+  "key": "konkuk|2|gate|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">246 m</td><td class=\"n\"><b>246 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.6%</td><td class=\"n\"><b>1.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.1분</td><td class=\"n\"><b>5.1분</b></td></tr>",
+  "svg": "82ba451a81dfb3a6"
+ },
+ {
+  "key": "konkuk|2|gate|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">390 m</td><td class=\"n\"><b>390 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.9%</td><td class=\"n\"><b>1.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">35%</td><td class=\"n\"><b>35%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.1분</td><td class=\"n\"><b>8.1분</b></td></tr>",
+  "svg": "1175e25105b9f3e9"
+ },
+ {
+  "key": "konkuk|2|gate|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">568 m</td><td class=\"n\"><b>568 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">11.8분</td><td class=\"n\"><b>11.8분</b></td></tr>",
+  "svg": "9345dd6f7e2d3690"
+ },
+ {
+  "key": "konkuk|2|gate|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">489 m</td><td class=\"n\"><b>489 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">10.2분</td><td class=\"n\"><b>10.2분</b></td></tr>",
+  "svg": "20477d7074c244ed"
+ },
+ {
+  "key": "konkuk|2|gate|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">380 m</td><td class=\"n\"><b>380 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">43%</td><td class=\"n\"><b>43%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.9분</td><td class=\"n\"><b>7.9분</b></td></tr>",
+  "svg": "7e4aa1a28ff326b5"
+ },
+ {
+  "key": "konkuk|2|mill|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">119 m</td><td class=\"n\"><b>119 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.4%</td><td class=\"n\"><b>2.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.5분</td><td class=\"n\"><b>2.5분</b></td></tr>",
+  "svg": "3e539bbf3539d71e"
+ },
+ {
+  "key": "konkuk|2|mill|mill",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "9b1ff951830b5c5a"
+ },
+ {
+  "key": "konkuk|2|mill|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">122 m</td><td class=\"n\"><b>122 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.5분</td><td class=\"n\"><b>2.5분</b></td></tr>",
+  "svg": "d5f353cf835c6346"
+ },
+ {
+  "key": "konkuk|2|mill|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">159 m</td><td class=\"n\"><b>159 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.2%</td><td class=\"n\"><b>2.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.3분</td><td class=\"n\"><b>3.3분</b></td></tr>",
+  "svg": "fc7de4c08545451d"
+ },
+ {
+  "key": "konkuk|2|mill|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">303 m</td><td class=\"n\"><b>303 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.2%</td><td class=\"n\"><b>2.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">55%</td><td class=\"n\"><b>55%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.3분</td><td class=\"n\"><b>6.3분</b></td></tr>",
+  "svg": "079a7b0f3a00d3e0"
+ },
+ {
+  "key": "konkuk|2|mill|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">471 m</td><td class=\"n\"><b>481 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>53%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">9.8분</td><td class=\"n\"><b>10.0분</b></td></tr>",
+  "svg": "accbce86b2485ef8"
+ },
+ {
+  "key": "konkuk|2|mill|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">370 m</td><td class=\"n\"><b>370 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.7분</td><td class=\"n\"><b>7.7분</b></td></tr>",
+  "svg": "fe10eaf542556bee"
+ },
+ {
+  "key": "konkuk|2|mill|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">261 m</td><td class=\"n\"><b>261 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>45%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.4분</td><td class=\"n\"><b>5.4분</b></td></tr>",
+  "svg": "4253d7db593f1ff3"
+ },
+ {
+  "key": "konkuk|2|lib|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">241 m</td><td class=\"n\"><b>241 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>45%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.0분</td><td class=\"n\"><b>5.0분</b></td></tr>",
+  "svg": "48ec53b85ad8f179"
+ },
+ {
+  "key": "konkuk|2|lib|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">122 m</td><td class=\"n\"><b>122 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.5분</td><td class=\"n\"><b>2.5분</b></td></tr>",
+  "svg": "d5f353cf835c6346"
+ },
+ {
+  "key": "konkuk|2|lib|lib",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "9b1ff951830b5c5a"
+ },
+ {
+  "key": "konkuk|2|lib|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">281 m</td><td class=\"n\"><b>281 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.9분</td><td class=\"n\"><b>5.9분</b></td></tr>",
+  "svg": "b2ad3e3961a369b4"
+ },
+ {
+  "key": "konkuk|2|lib|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">425 m</td><td class=\"n\"><b>425 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">53%</td><td class=\"n\"><b>53%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.9분</td><td class=\"n\"><b>8.9분</b></td></tr>",
+  "svg": "4ca9a4283e801897"
+ },
+ {
+  "key": "konkuk|2|lib|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">349 m</td><td class=\"n\"><b>603 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">43%</td><td class=\"n\"><b>52%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.3분</td><td class=\"n\"><b>12.6분</b></td></tr>",
+  "svg": "486e1c8c7c33124c"
+ },
+ {
+  "key": "konkuk|2|lib|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">248 m</td><td class=\"n\"><b>248 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">36%</td><td class=\"n\"><b>36%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.2분</td><td class=\"n\"><b>5.2분</b></td></tr>",
+  "svg": "15a8970be5460ffa"
+ },
+ {
+  "key": "konkuk|2|lib|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">139 m</td><td class=\"n\"><b>139 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.9%</td><td class=\"n\"><b>2.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.9분</td><td class=\"n\"><b>2.9분</b></td></tr>",
+  "svg": "118120e0440791cf"
+ },
+ {
+  "key": "konkuk|2|stu|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">246 m</td><td class=\"n\"><b>246 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.6%</td><td class=\"n\"><b>1.6%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.1분</td><td class=\"n\"><b>5.1분</b></td></tr>",
+  "svg": "82ba451a81dfb3a6"
+ },
+ {
+  "key": "konkuk|2|stu|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">159 m</td><td class=\"n\"><b>159 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.2%</td><td class=\"n\"><b>2.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.3분</td><td class=\"n\"><b>3.3분</b></td></tr>",
+  "svg": "fc7de4c08545451d"
+ },
+ {
+  "key": "konkuk|2|stu|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">281 m</td><td class=\"n\"><b>281 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.9분</td><td class=\"n\"><b>5.9분</b></td></tr>",
+  "svg": "b2ad3e3961a369b4"
+ },
+ {
+  "key": "konkuk|2|stu|stu",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "9b1ff951830b5c5a"
+ },
+ {
+  "key": "konkuk|2|stu|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">144 m</td><td class=\"n\"><b>144 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.9%</td><td class=\"n\"><b>1.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.0분</td><td class=\"n\"><b>3.0분</b></td></tr>",
+  "svg": "5c1486ba988c4249"
+ },
+ {
+  "key": "konkuk|2|stu|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">322 m</td><td class=\"n\"><b>322 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">54%</td><td class=\"n\"><b>54%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.7분</td><td class=\"n\"><b>6.7분</b></td></tr>",
+  "svg": "2aa2fc09ff535de3"
+ },
+ {
+  "key": "konkuk|2|stu|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">301 m</td><td class=\"n\"><b>301 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.3분</td><td class=\"n\"><b>6.3분</b></td></tr>",
+  "svg": "6e831c411427505b"
+ },
+ {
+  "key": "konkuk|2|stu|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">192 m</td><td class=\"n\"><b>192 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.1%</td><td class=\"n\"><b>3.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">15%</td><td class=\"n\"><b>15%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.0분</td><td class=\"n\"><b>4.0분</b></td></tr>",
+  "svg": "0ebcf0f985024e74"
+ },
+ {
+  "key": "konkuk|2|eng|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">390 m</td><td class=\"n\"><b>390 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.9%</td><td class=\"n\"><b>1.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">35%</td><td class=\"n\"><b>35%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.1분</td><td class=\"n\"><b>8.1분</b></td></tr>",
+  "svg": "1175e25105b9f3e9"
+ },
+ {
+  "key": "konkuk|2|eng|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">303 m</td><td class=\"n\"><b>303 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.2%</td><td class=\"n\"><b>2.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">55%</td><td class=\"n\"><b>55%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.3분</td><td class=\"n\"><b>6.3분</b></td></tr>",
+  "svg": "079a7b0f3a00d3e0"
+ },
+ {
+  "key": "konkuk|2|eng|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">425 m</td><td class=\"n\"><b>425 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">53%</td><td class=\"n\"><b>53%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">8.9분</td><td class=\"n\"><b>8.9분</b></td></tr>",
+  "svg": "4ca9a4283e801897"
+ },
+ {
+  "key": "konkuk|2|eng|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">144 m</td><td class=\"n\"><b>144 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">1.9%</td><td class=\"n\"><b>1.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>60%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.0분</td><td class=\"n\"><b>3.0분</b></td></tr>",
+  "svg": "5c1486ba988c4249"
+ },
+ {
+  "key": "konkuk|2|eng|eng",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "9b1ff951830b5c5a"
+ },
+ {
+  "key": "konkuk|2|eng|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">178 m</td><td class=\"n\"><b>178 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.7분</td><td class=\"n\"><b>3.7분</b></td></tr>",
+  "svg": "e059b6f03d339a86"
+ },
+ {
+  "key": "konkuk|2|eng|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">201 m</td><td class=\"n\"><b>445 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>33%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.2분</td><td class=\"n\"><b>9.3분</b></td></tr>",
+  "svg": "25db4a8a21652ad9"
+ },
+ {
+  "key": "konkuk|2|eng|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">310 m</td><td class=\"n\"><b>336 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>3.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">36%</td><td class=\"n\"><b>34%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.5분</td><td class=\"n\"><b>7.0분</b></td></tr>",
+  "svg": "4a5cbe6ed4c01e8f"
+ },
+ {
+  "key": "konkuk|2|dorm|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">568 m</td><td class=\"n\"><b>568 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">11.8분</td><td class=\"n\"><b>11.8분</b></td></tr>",
+  "svg": "9345dd6f7e2d3690"
+ },
+ {
+  "key": "konkuk|2|dorm|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">471 m</td><td class=\"n\"><b>481 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>53%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">9.8분</td><td class=\"n\"><b>10.0분</b></td></tr>",
+  "svg": "accbce86b2485ef8"
+ },
+ {
+  "key": "konkuk|2|dorm|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">349 m</td><td class=\"n\"><b>603 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">43%</td><td class=\"n\"><b>52%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.3분</td><td class=\"n\"><b>12.6분</b></td></tr>",
+  "svg": "486e1c8c7c33124c"
+ },
+ {
+  "key": "konkuk|2|dorm|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">322 m</td><td class=\"n\"><b>322 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">54%</td><td class=\"n\"><b>54%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.7분</td><td class=\"n\"><b>6.7분</b></td></tr>",
+  "svg": "2aa2fc09ff535de3"
+ },
+ {
+  "key": "konkuk|2|dorm|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">178 m</td><td class=\"n\"><b>178 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">6.2%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">50%</td><td class=\"n\"><b>50%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">3.7분</td><td class=\"n\"><b>3.7분</b></td></tr>",
+  "svg": "e059b6f03d339a86"
+ },
+ {
+  "key": "konkuk|2|dorm|dorm",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "9b1ff951830b5c5a"
+ },
+ {
+  "key": "konkuk|2|dorm|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">101 m</td><td class=\"n\"><b>623 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>6개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>38%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.1분</td><td class=\"n\"><b>13.0분</b></td></tr>",
+  "svg": "97e9c1ce2d6d5f57"
+ },
+ {
+  "key": "konkuk|2|dorm|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">210 m</td><td class=\"n\"><b>514 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">44%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.4분</td><td class=\"n\"><b>10.7분</b></td></tr>",
+  "svg": "275186e20d3f69fe"
+ },
+ {
+  "key": "konkuk|2|art|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">489 m</td><td class=\"n\"><b>489 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">10.2분</td><td class=\"n\"><b>10.2분</b></td></tr>",
+  "svg": "20477d7074c244ed"
+ },
+ {
+  "key": "konkuk|2|art|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">370 m</td><td class=\"n\"><b>370 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.7분</td><td class=\"n\"><b>7.7분</b></td></tr>",
+  "svg": "fe10eaf542556bee"
+ },
+ {
+  "key": "konkuk|2|art|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">248 m</td><td class=\"n\"><b>248 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">36%</td><td class=\"n\"><b>36%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.2분</td><td class=\"n\"><b>5.2분</b></td></tr>",
+  "svg": "15a8970be5460ffa"
+ },
+ {
+  "key": "konkuk|2|art|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">301 m</td><td class=\"n\"><b>301 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">4개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">20%</td><td class=\"n\"><b>20%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.3분</td><td class=\"n\"><b>6.3분</b></td></tr>",
+  "svg": "6e831c411427505b"
+ },
+ {
+  "key": "konkuk|2|art|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">201 m</td><td class=\"n\"><b>445 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>33%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.2분</td><td class=\"n\"><b>9.3분</b></td></tr>",
+  "svg": "25db4a8a21652ad9"
+ },
+ {
+  "key": "konkuk|2|art|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">101 m</td><td class=\"n\"><b>623 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>6개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">60%</td><td class=\"n\"><b>38%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.1분</td><td class=\"n\"><b>13.0분</b></td></tr>",
+  "svg": "97e9c1ce2d6d5f57"
+ },
+ {
+  "key": "konkuk|2|art|art",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "9b1ff951830b5c5a"
+ },
+ {
+  "key": "konkuk|2|art|lake",
+  "rows": "<tr><td>거리</td><td class=\"n\">109 m</td><td class=\"n\"><b>109 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.3분</td><td class=\"n\"><b>2.3분</b></td></tr>",
+  "svg": "1faf0bbef0afdec7"
+ },
+ {
+  "key": "konkuk|2|lake|gate",
+  "rows": "<tr><td>거리</td><td class=\"n\">380 m</td><td class=\"n\"><b>380 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">2개</td><td class=\"n\"><b>2개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">43%</td><td class=\"n\"><b>43%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">7.9분</td><td class=\"n\"><b>7.9분</b></td></tr>",
+  "svg": "7e4aa1a28ff326b5"
+ },
+ {
+  "key": "konkuk|2|lake|mill",
+  "rows": "<tr><td>거리</td><td class=\"n\">261 m</td><td class=\"n\"><b>261 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.8%</td><td class=\"n\"><b>3.8%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">45%</td><td class=\"n\"><b>45%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">5.4분</td><td class=\"n\"><b>5.4분</b></td></tr>",
+  "svg": "4253d7db593f1ff3"
+ },
+ {
+  "key": "konkuk|2|lake|lib",
+  "rows": "<tr><td>거리</td><td class=\"n\">139 m</td><td class=\"n\"><b>139 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">2.9%</td><td class=\"n\"><b>2.9%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">0개</td><td class=\"n\"><b>0개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">40%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.9분</td><td class=\"n\"><b>2.9분</b></td></tr>",
+  "svg": "118120e0440791cf"
+ },
+ {
+  "key": "konkuk|2|lake|stu",
+  "rows": "<tr><td>거리</td><td class=\"n\">192 m</td><td class=\"n\"><b>192 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">3.1%</td><td class=\"n\"><b>3.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>3개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">15%</td><td class=\"n\"><b>15%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.0분</td><td class=\"n\"><b>4.0분</b></td></tr>",
+  "svg": "0ebcf0f985024e74"
+ },
+ {
+  "key": "konkuk|2|lake|eng",
+  "rows": "<tr><td>거리</td><td class=\"n\">310 m</td><td class=\"n\"><b>336 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">계단</td><td class=\"n\"><b>3.1%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>4개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">36%</td><td class=\"n\"><b>34%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">6.5분</td><td class=\"n\"><b>7.0분</b></td></tr>",
+  "svg": "4a5cbe6ed4c01e8f"
+ },
+ {
+  "key": "konkuk|2|lake|dorm",
+  "rows": "<tr><td>거리</td><td class=\"n\">210 m</td><td class=\"n\"><b>514 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">9.4%</td><td class=\"n\"><b>6.2%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">1곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">3개</td><td class=\"n\"><b>5개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">44%</td><td class=\"n\"><b>40%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">4.4분</td><td class=\"n\"><b>10.7분</b></td></tr>",
+  "svg": "275186e20d3f69fe"
+ },
+ {
+  "key": "konkuk|2|lake|art",
+  "rows": "<tr><td>거리</td><td class=\"n\">109 m</td><td class=\"n\"><b>109 m</b></td></tr><tr><td>최대 경사</td><td class=\"n\">4.4%</td><td class=\"n\"><b>4.4%</b></td></tr><tr><td>통행 불가 구간</td><td class=\"n\">0곳</td><td class=\"n\"><b>0곳</b></td></tr><tr><td>둔턱</td><td class=\"n\">1개</td><td class=\"n\"><b>1개</b></td></tr><tr><td>그늘 비율</td><td class=\"n\">30%</td><td class=\"n\"><b>30%</b></td></tr><tr><td>예상 시간</td><td class=\"n\">2.3분</td><td class=\"n\"><b>2.3분</b></td></tr>",
+  "svg": "1faf0bbef0afdec7"
+ },
+ {
+  "key": "konkuk|2|lake|lake",
+  "rows": "<tr><td colspan=\"3\">출발지와 도착지를 다르게 골라주세요.</td></tr>",
+  "svg": "9b1ff951830b5c5a"
+ }
+]
