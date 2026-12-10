@@ -370,3 +370,28 @@ test('다음 단계 섹션: 서울 앱 화면과 링크', async () => {
   summary.push('- 다음 단계 섹션: 서울 앱 화면·링크 2개 확인');
   await ctx.close();
 });
+
+test('원격 측정 섹션: 추정 vs 원격 측정 표·막대가 데이터와 일치하고 "현장 실측 아님" 표시가 있다', async () => {
+  const D = (() => { const s = fs.readFileSync(path.join(siteDir, 'measure-data.js'), 'utf8'); return JSON.parse(s.slice(s.indexOf('{'), s.lastIndexOf('}') + 1)); })();
+  for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
+    const { ctx, page, problems } = await open(viewport);
+    await page.locator('#measure').scrollIntoViewIfNeeded();
+    const st = await page.evaluate(() => ({ ...window.__wcMeasure, rows: document.querySelectorAll('#wm-table tbody tr').length,
+      text: document.getElementById('measure').innerText,
+      vals: [...document.querySelectorAll('#wm-svg rect')].map(r => [r.dataset.k, +r.dataset.v]),
+      overflow: document.getElementById('measure').scrollWidth > document.documentElement.clientWidth }));
+    assert.equal(st.rows, D.rows.length);
+    assert.equal(st.bars, D.rows.length * 3);
+    assert.equal(st.errs, D.rows.length);
+    const want = D.rows.flatMap(r => [['site', r.site_dem_pct], ['cop', r.copernicus_pct], ['rem', r.remote_pct]]);
+    assert.deepEqual(st.vals, want, '막대 값 = 데이터');
+    assert.match(st.text, /현장 실측 아님/);
+    assert.match(st.text, /로드뷰/);
+    for (const r of D.rows) assert.ok(r.remote_unc_pct > 0 && r.remote_unc_pct < 5, `${r.id} 불확도 범위`);
+    assert.equal(st.overflow, false, '가로 넘침 없음');
+    assert.deepEqual(problems, []);
+    await page.locator('#measure').screenshot({ path: path.join(outDir, `measure-${viewport.width}.png`) });
+    await ctx.close();
+  }
+  summary.push(`- 원격 측정 섹션: ${D.rows.length}개 구간, 추정-원격 최대 차이 ${Math.max(...D.rows.map(r => r.site_dem_pct - r.remote_pct)).toFixed(1)}%p, 데스크톱·휴대폰 표시 확인`);
+});

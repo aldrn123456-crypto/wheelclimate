@@ -281,6 +281,62 @@ render();
 }
 </script>
 </section>
+<section id="measure" class="ws wm" aria-labelledby="wm-h">
+<style>
+.wm{padding-top:0}
+.wm .wm-grid{display:grid;grid-template-columns:1.35fr 1fr;border:1px solid var(--ws-line);border-radius:22px;overflow:hidden;background:#fff}
+.wm .wm-chart{padding:clamp(18px,2.4vw,32px);border-right:1px solid var(--ws-rule)}
+.wm .wm-chart svg{width:100%;height:auto;display:block}
+.wm .wm-side{padding:clamp(22px,3vw,44px);display:flex;flex-direction:column;gap:16px}
+.wm table{width:100%;border-collapse:collapse;font-size:13px;color:var(--ws-ink)}
+.wm th,.wm td{padding:8px 4px;border-bottom:1px solid var(--ws-rule);text-align:right;white-space:nowrap}
+.wm th:first-child,.wm td:first-child{text-align:left;white-space:normal}
+.wm th{font-weight:600;color:var(--ws-mute);font-size:12px}
+.wm .wm-big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ws-rule)}
+.wm .wm-big div{padding:12px 0;font-size:13px;color:var(--ws-mute)}.wm .wm-big b{display:block;font:600 23px Arial,sans-serif;color:var(--ws-ink);margin-top:2px}
+.wm .wt-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ws-mute)}
+.wm .wt-leg i{display:inline-block;width:22px;height:5px;border-radius:3px;vertical-align:middle;margin-right:6px}
+.wm .wm-tag{display:inline-block;font-size:12px;color:var(--ws-pine);border:1px solid var(--ws-line);border-radius:999px;padding:2px 10px}
+.wm .wt-src{font-size:13px;line-height:1.7;color:#546152;margin:0}
+@media(max-width:960px){.wm .wm-grid{grid-template-columns:minmax(0,1fr)}.wm .wm-chart{border-right:0;border-bottom:1px solid var(--ws-rule)}}
+</style>
+<div class="ws-intro">
+  <div><h2 id="wm-h">지도만으로는<br>경사를 알 수 없습니다.</h2>
+  <p>위 지도의 경사는 30 m 간격 공공 고도 자료로 추정한 값입니다. 한남대 4개 구간을 로드뷰 영상으로 다시 재 보니, 추정값이 로드뷰로 잰 값보다 최대 열 배 가까이 가팔랐습니다. WheelSense가 휠체어에서 직접 재야 하는 이유입니다.</p></div>
+</div>
+<div class="wm-grid">
+  <div class="wm-chart"><svg id="wm-svg" viewBox="0 0 560 330" role="img" aria-label="구간별 경사: 공공 고도 추정, 다른 공공 고도, 로드뷰 원격 측정 비교"></svg></div>
+  <div class="wm-side">
+    <span class="wm-tag" id="wm-label">원격 측정 (현장 실측 아님)</span>
+    <div class="wm-big" id="wm-big"></div>
+    <div class="wt-leg"><span><i style="background:#997039"></i>현재 추정 (SRTM 30 m)</span><span><i style="background:#b9a99a"></i>다른 공공 고도 (Copernicus 30 m)</span><span><i style="background:#244d3b"></i>로드뷰 원격 측정 ± 불확도</span></div>
+    <table id="wm-table"><thead><tr><th>구간</th><th>추정</th><th>원격 측정</th><th>차이</th></tr></thead><tbody></tbody></table>
+    <p class="wt-src" id="wm-src"></p>
+  </div>
+</div>
+<script src="measure-data.js"></script>
+<script>
+(()=>{const M=window.WC_MEASURE,svg=document.getElementById('wm-svg');if(!M){svg.outerHTML='<p class="wt-src">측정 자료 준비 중</p>';return}
+const R=M.rows,W=560,H=330,L=40,B=280,T=20,top=22,y=v=>B-(B-T)*Math.min(v,top)/top,ns='http://www.w3.org/2000/svg';
+const el=(t,a,txt)=>{const e=document.createElementNS(ns,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;svg.appendChild(e);return e};
+for(let v=0;v<=20;v+=5){el('line',{x1:L,x2:W-8,y1:y(v),y2:y(v),stroke:'#e4e8de','stroke-width':1});el('text',{x:L-8,y:y(v)+4,'text-anchor':'end','font-size':11,fill:'#566457'},v+'%')}
+el('line',{x1:L,x2:W-8,y1:y(8.33),y2:y(8.33),stroke:'#566457','stroke-dasharray':'4 3'});el('text',{x:W-10,y:y(8.33)-6,'text-anchor':'end','font-size':11,fill:'#566457'},'경사로 기준 1/12 = 8.33%');
+const gw=(W-L-8)/R.length,bw=Math.min(30,gw/4);
+R.forEach((r,i)=>{const cx=L+gw*(i+.5),bars=[[r.site_dem_pct,'#997039','site'],[r.copernicus_pct,'#b9a99a','cop'],[r.remote_pct,'#244d3b','rem']];
+ bars.forEach(([v,c,k],j)=>{const x=cx+(j-1.5)*(bw+2),h=Math.max(B-y(v),1);const b=el('rect',{x,y:B-h,width:bw,height:h,rx:3,fill:c,'data-k':k,'data-v':v});
+  const t=document.createElementNS(ns,'title');t.textContent=`${r.id} ${r.place}: ${v}%`;b.appendChild(t);
+  if(k!=='cop')el('text',{x:x+bw/2,y:B-h-(k==='rem'?(B-y(r.remote_pct+r.remote_unc_pct))-h+5:5),'text-anchor':'middle','font-size':11,fill:'#202f26'},k==='site'?Math.round(v):v.toFixed(1))});
+ const rx=cx+.5*(bw+2)+bw/2;el('line',{x1:rx,x2:rx,y1:y(Math.max(0,r.remote_pct-r.remote_unc_pct)),y2:y(r.remote_pct+r.remote_unc_pct),stroke:'#202f26','stroke-width':1.2,class:'wm-err'});
+ el('text',{x:cx,y:B+18,'text-anchor':'middle','font-size':12,fill:'#202f26'},r.id);el('text',{x:cx,y:B+33,'text-anchor':'middle','font-size':10,fill:'#566457'},r.place.replace(/\(.*\)/,''))});
+const tb=document.querySelector('#wm-table tbody');R.forEach(r=>{const tr=document.createElement('tr');tr.innerHTML=`<td>${r.id} ${r.place}</td><td>${r.site_dem_pct}%</td><td>${r.remote_pct}% ±${r.remote_unc_pct}</td><td>${(r.site_dem_pct-r.remote_pct).toFixed(1)}%p</td>`;tb.appendChild(tr)});
+const steep=R.filter(r=>r.site_dem_pct>8.33),maxErr=Math.max(...R.map(r=>r.site_dem_pct-r.remote_pct));
+document.getElementById('wm-big').innerHTML=`<div>추정 '경사로 기준 초과' 구간 중 원격 측정도 초과<b>${steep.filter(r=>r.remote_pct>8.33).length} / ${steep.length}</b></div><div>추정과 원격 측정의 최대 차이<b>${maxErr.toFixed(1)}%p</b></div>`;
+document.getElementById('wm-label').textContent=M.label;
+document.getElementById('wm-src').textContent=`측정 방법: ${M.method} 한계: ${M.limits} 같은 10개 구간에서 두 공공 고도 자료끼리도 평균 ${M.dem_pair.mean_gap}%p, 최대 ${M.dem_pair.max_gap}%p 어긋남.`;
+window.__wcMeasure={rows:R.length,bars:svg.querySelectorAll('rect').length,errs:svg.querySelectorAll('.wm-err').length,maxErr};
+})();
+</script>
+</section>
 <section id="bim" class="ws wb" aria-labelledby="wb-h">
 <style>
 .wb .wb-grid{display:grid;grid-template-columns:1.5fr 1fr;border:1px solid var(--ws-line);border-radius:22px;overflow:hidden;background:#fff}
