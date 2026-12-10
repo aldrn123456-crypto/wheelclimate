@@ -116,3 +116,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: 배포된 주소 확인
+        env:
+          URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -e
+          for f in "" route.js terrain-data.js; do
+            for i in 1 2 3 4 5 6; do
+              code=$(curl -s -o /tmp/f -w "%{http_code}" "${URL}${f}")
+              [ "$code" = 200 ] && break; sleep 10
+            done
+            echo "${URL}${f} -> $code ($(wc -c < /tmp/f) bytes)" | tee -a "$GITHUB_STEP_SUMMARY"
+            [ "$code" = 200 ]
+          done
+          curl -s "${URL}" | grep -q "실제 지형을 얹습니다"
+          echo "- 배포본에 실제 지형 섹션 포함 확인" >> "$GITHUB_STEP_SUMMARY"
