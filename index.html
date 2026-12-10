@@ -41,63 +41,69 @@
 </div></section>
 <section id="campus" class="ws" aria-labelledby="ws-h">
 <style>
-.ws{--ws-pine:#224c3b;--ws-deep:#1b362a;--ws-lime:#e0f2ae;--ws-ink:#202f26;--ws-mute:#566457;--ws-line:#cbd2c4;--ws-land:#e8eede;--ws-ok:#2f8f6a;--ws-warn:#d17b22;--ws-bad:#c23b33;--ws-route:#224c3b;--ws-route-band:#a7bfad;background:#f6f6ef;color:var(--ws-ink);padding:clamp(64px,9vw,140px) var(--edge,24px)}
+/* 초안(.compare .demo)과 같은 디자인 언어: 같은 카드·지도 바탕·버튼·표, 경로 색은 두 가지(그늘 고려 #387459 실선, 최단 #997039 점선)만 */
+.ws{--ws-pine:#244d3b;--ws-ink:#202f26;--ws-mute:#566457;--ws-line:#ccd3c6;--ws-rule:#e4e8de;--ws-land:#e8eede;--ws-lime:#e0f2ae;--ws-rec:#387459;--ws-short:#997039;--ws-block:#b9a99a;background:#f6f6ef;color:var(--ws-ink);padding:clamp(64px,9vw,140px) var(--edge,24px)}
 .ws *{box-sizing:border-box;min-width:0}
 .ws h2{font-size:clamp(34px,3.3vw,52px);line-height:1.2;letter-spacing:-.055em;margin:0}
-.ws .ws-intro{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between;margin-bottom:clamp(20px,3vw,36px)}
-.ws .ws-intro p{color:var(--ws-mute);font-size:clamp(16px,1.3vw,19px);line-height:1.7;margin:16px 0 0;max-width:44ch}
-.ws button,.ws select{font:inherit;font-weight:700;min-height:44px;border-radius:32px;border:1.5px solid var(--ws-line);background:#fff;color:var(--ws-ink);padding:0 18px;cursor:pointer}
-.ws select{border-radius:12px;width:100%;font-weight:600;font-size:16px}
-.ws button[aria-pressed=true]{background:var(--ws-pine);border-color:var(--ws-pine);color:#f8fbef}
-.ws .ws-seg{display:flex;gap:6px;flex-wrap:wrap}
-.ws .ws-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:20px}
-.ws .ws-map{position:relative;background:var(--ws-land);border-radius:20px;overflow:hidden;aspect-ratio:1000/640;border:1px solid var(--ws-line)}
-.ws .ws-map svg{position:absolute;inset:0;width:100%;height:100%}
-.ws .ws-panel{background:#fff;border:1px solid var(--ws-line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px}
-.ws label,.ws .ws-lbl{font-size:13px;color:var(--ws-mute);display:block;margin-bottom:5px}
+.ws h3{font-size:18px;letter-spacing:-.03em;margin:0 0 14px}
+.ws .ws-intro{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between;margin-bottom:45px}
+.ws .ws-intro p{color:var(--ws-mute);font-size:clamp(16px,1.4vw,20px);line-height:1.78;margin:24px 0 0;max-width:37ch}
+.ws .ws-seg{display:flex;gap:8px}
+.ws .ws-seg button{flex:1;font:inherit;font-size:15px;min-height:44px;border:1px solid #c6cec3;border-radius:30px;background:#fff;color:#314939;padding:0 18px;cursor:pointer;white-space:nowrap}
+.ws .ws-seg button[aria-pressed=true]{background:var(--ws-pine);color:#fff;border-color:var(--ws-pine)}
+.ws #ws-tabs{min-width:220px}
+.ws .ws-demo{display:grid;grid-template-columns:1.15fr 1fr;border:1px solid var(--ws-line);border-radius:22px;overflow:hidden;background:#fff}
+.ws .ws-demo{grid-template-columns:1.5fr 1fr}.ws svg text.e{font-size:24px;font-weight:700;fill:#223829}.ws svg text.n{font-size:20px;font-weight:500;fill:#566457}.ws .ws-map{position:relative;background:var(--ws-land) radial-gradient(circle at 6px 8px,#adbd9e 1.5px,transparent 2px) 0 0/30px 30px;min-height:440px;padding:52px 0 44px}
+.ws .ws-map svg{position:absolute;inset:52px 0 44px;width:100%;height:calc(100% - 96px)}
+.ws .ws-mt,.ws .ws-leg{position:absolute;left:22px;display:flex;align-items:center;gap:8px;font-size:13px;pointer-events:none}
+.ws .ws-mt{top:14px;left:14px;font-weight:700;background:#e8eedeeb;border-radius:8px;padding:6px 10px}.ws .ws-mt i{width:9px;height:9px;background:#3b7456;border-radius:50%}
+.ws .ws-leg{bottom:14px;gap:6px 16px;flex-wrap:wrap;right:auto;max-width:calc(100% - 44px);background:#e8eedeeb;border-radius:8px;padding:6px 10px;left:14px}
+.ws .ws-leg b{font-weight:400}.ws .ws-leg .r{color:var(--ws-rec)}.ws .ws-leg .s{color:var(--ws-short)}.ws .ws-leg .x{color:var(--ws-block)}
+.ws .ws-ctl{padding:clamp(22px,3vw,48px);display:flex;flex-direction:column;gap:22px}
+.ws label,.ws .ws-lbl{font-size:13px;color:var(--ws-mute);display:block;margin-bottom:8px}
 .ws .ws-two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.ws table{width:100%;border-collapse:collapse;font-size:15px}
-.ws th,.ws td{padding:7px 4px;border-bottom:1px solid var(--ws-line);text-align:left}
-.ws th{font-size:13px;color:var(--ws-mute);font-weight:500}.ws td.n,.ws th.n{text-align:right;white-space:nowrap}
-.ws .ws-leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--ws-mute)}
-.ws .ws-leg i{display:inline-block;width:20px;height:6px;border-radius:3px;vertical-align:middle;margin-right:6px}
-.ws .ws-info{font-size:14px;color:var(--ws-mute);border-top:1px solid var(--ws-line);padding-top:12px;min-height:84px;line-height:1.6}
-.ws .ws-info strong{color:var(--ws-ink)}
-.ws .ws-note{font-size:13px;color:var(--ws-mute);margin:10px 0 0;line-height:1.6}
+.ws select{font:inherit;font-size:16px;width:100%;min-height:44px;border:1px solid #c6cec3;border-radius:12px;background:#fff;color:var(--ws-ink);padding:0 12px}
+.ws table{border-collapse:collapse;width:100%;font-size:14px;text-align:right}
+.ws caption{text-align:left;font-size:18px;font-weight:700;padding-bottom:14px}
+.ws th,.ws td{padding:10px 2px;border-bottom:1px solid var(--ws-rule)}
+.ws th{font-weight:500;color:var(--ws-mute)}.ws th:first-child,.ws td:first-child{text-align:left}
+.ws td.n:last-child{color:var(--ws-pine)}
+.ws .ws-play{align-self:flex-start;font:inherit;font-size:15px;min-height:44px;border:0;border-radius:30px;background:var(--ws-lime);color:#183722;padding:0 22px;cursor:pointer}
+.ws .ws-info{font-size:13px;color:var(--ws-mute);line-height:1.7;min-height:66px}
+.ws .ws-info strong{color:var(--ws-ink);font-size:14px}
+.ws .ws-note{font-size:13px;line-height:1.7;color:#546152;margin:14px 0 0}
 .ws .ws-lower{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;margin-top:20px}
-.ws .ws-card{background:#fff;border:1px solid var(--ws-line);border-radius:20px;padding:20px}
-.ws .ws-card h3{font-size:20px;letter-spacing:-.04em;margin:0 0 10px}
-.ws .ws-fig{position:relative;min-height:210px}.ws .ws-fig svg{position:absolute;inset:0;width:100%;height:100%}
-.ws .ws-stat{display:flex;gap:20px;flex-wrap:wrap;margin-top:8px}.ws .ws-stat div{font-size:13px;color:var(--ws-mute)}.ws .ws-stat b{display:block;font-size:24px;color:var(--ws-ink)}
-.ws .ws-pipe{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}
-.ws .ws-pipe span{background:var(--ws-land);border-radius:10px;padding:6px 10px}.ws .ws-pipe em{font-style:normal;color:var(--ws-warn)}
-.ws .ws-play{background:var(--ws-lime)!important;border:0!important;color:#183722!important}
-@media(max-width:960px){.ws .ws-grid,.ws .ws-lower{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.ws .ws-map{aspect-ratio:1000/780}}
+.ws .ws-card{background:#fff;border:1px solid var(--ws-line);border-radius:22px;padding:clamp(22px,2.4vw,36px)}
+.ws .ws-fig{position:relative;min-height:200px}.ws .ws-fig svg{position:absolute;inset:0;width:100%;height:100%}
+.ws .ws-stat{display:flex;gap:28px;flex-wrap:wrap;margin-top:10px;border-top:1px solid var(--ws-rule);padding-top:14px}
+.ws .ws-stat div{font-size:13px;color:var(--ws-mute)}.ws .ws-stat b{display:block;font:600 23px Arial,sans-serif;color:var(--ws-ink);margin-top:2px}
+.ws .ws-pipe{list-style:none;margin:0;padding:0;counter-reset:p}
+.ws .ws-pipe li{counter-increment:p;display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--ws-rule);font-size:14px}
+.ws .ws-pipe li::before{content:counter(p);font:600 13px Arial,sans-serif;color:var(--ws-rec);width:14px}
+@media(max-width:960px){.ws .ws-demo,.ws .ws-lower{grid-template-columns:minmax(0,1fr)}.ws .ws-map{min-height:0;aspect-ratio:1000/780}}
+@media(max-width:600px){.ws svg text.e{font-size:40px}.ws svg text.n{font-size:34px}.ws .ws-map{aspect-ratio:auto;padding:44px 0 0;min-height:0}.ws .ws-map svg{position:static;width:100%;height:auto;display:block}.ws .ws-leg{position:static;padding:10px 14px 14px;gap:6px 14px;font-size:12px}.ws .ws-mt{left:14px;top:14px}.ws #ws-tabs{min-width:0;width:100%}}
 </style>
 <div class="ws-intro">
   <div><h2 id="ws-h">두 캠퍼스에서<br>먼저 그려본 지도.</h2>
   <p>한남대와 건국대의 주요 동선을 WheelSense 측정값과 시간대별 그늘로 다시 계산했습니다. 통행이 불가한 구간은 빼고, 남은 길끼리 비교합니다.</p></div>
   <div class="ws-seg" id="ws-tabs" role="group" aria-label="캠퍼스 선택"></div>
 </div>
-<div class="ws-grid">
-  <div>
-    <div class="ws-map"><svg id="ws-svg" viewBox="0 0 1000 640" role="img" aria-label="캠퍼스 보행로 개략도"></svg></div>
-    <p class="ws-note">샘플 데이터 기반 개략도입니다. 건물 배치와 구간 수치는 실측 전 예시이며, 파일럿 주행 후 실제 측정값으로 교체됩니다.</p>
-  </div>
-  <div class="ws-panel">
+<div class="ws-demo">
+  <div class="ws-map"><div class="ws-mt"><i></i><span id="ws-mt">캠퍼스 보행로 개략도</span></div><svg id="ws-svg" viewBox="60 40 880 580" role="img" aria-label="캠퍼스 보행로 개략도"></svg>
+    <div class="ws-leg"><span class="r">━ <b>그늘 고려 추천</b></span><span class="s">┄ <b>최단</b></span><span class="x">╳ <b>통행 불가 (경사 8.3% 초과·계단)</b></span></div></div>
+  <div class="ws-ctl">
     <div class="ws-two"><div><label for="ws-from">출발</label><select id="ws-from"></select></div><div><label for="ws-to">도착</label><select id="ws-to"></select></div></div>
     <div><span class="ws-lbl">출발 시각</span><div class="ws-seg" id="ws-time" role="group" aria-label="출발 시각"></div></div>
-    <table><thead><tr><th>비교 항목</th><th class="n">최단</th><th class="n">추천</th></tr></thead><tbody id="ws-rows"></tbody></table>
+    <table><caption>두 경로 비교</caption><thead><tr><th>비교 항목</th><th class="n">최단</th><th class="n">추천</th></tr></thead><tbody id="ws-rows"></tbody></table>
     <button type="button" class="ws-play" id="ws-play">추천 경로 주행 재생 ↗</button>
-    <div class="ws-leg"><span><i style="background:var(--ws-ok)"></i>양호 · 경사 5% 이하</span><span><i style="background:var(--ws-warn)"></i>주의 · 5–8.3%</span><span><i style="background:var(--ws-bad)"></i>통행 불가 · 8.3% 초과, 계단</span><span><i style="background:var(--ws-route-band)"></i>추천 경로</span></div>
     <div class="ws-info" id="ws-info">지도에서 구간을 누르면 측정값이 여기에 표시됩니다.</div>
   </div>
 </div>
+<p class="ws-note">샘플 데이터 기반 개략도입니다. 건물 배치와 구간 수치는 실측 전 예시이며, 파일럿 주행 후 실제 측정값으로 교체됩니다.</p>
 <div class="ws-lower">
   <div class="ws-card"><h3>WheelSense 센서 신호</h3><div class="ws-fig" id="ws-fig"><svg id="ws-spark" aria-label="경사와 진동 신호 그래프"></svg></div><div class="ws-stat" id="ws-stat"></div></div>
   <div class="ws-card"><h3>데이터가 지도가 되기까지</h3>
-    <div class="ws-pipe"><span>IMU·GNSS 측정</span><em>→</em><span>ESP32 1초 요약</span><em>→</em><span>스마트폰 업로드</span><em>→</em><span>구간별 집계·등급</span><em>→</em><span>그늘·경로 계산</span></div>
+    <ol class="ws-pipe"><li>IMU·GNSS로 경사, 진동, 위치 측정</li><li>ESP32가 1초 단위로 요약</li><li>스마트폰으로 업로드</li><li>구간별로 모아 통행 등급 매기기</li><li>그늘과 함께 경로 계산</li></ol>
     <p class="ws-note">경사 기준은 장애인등편의법 시행규칙의 경사로 기울기 1/12(8.3%)입니다. 같은 구간을 여러 번 주행할수록 등급의 신뢰도가 올라갑니다. IMU는 경사와 진동을 직접 재지만, 노면 마찰이나 결빙은 추정만 가능해 별도 검증을 거칩니다.</p>
   </div>
 </div>
@@ -113,34 +119,40 @@ const data=()=>R.buildGraph(C[key]);
 const dijkstra=R.dijkstra,cShort=R.costShort,cRec=e=>R.costRec(e,ti);
 const sum=p=>R.summarize(p,ti);
 function ui(){$('ws-tabs').innerHTML=Object.entries(C).map(([k,c])=>`<button type="button" data-k="${k}" aria-pressed="${k===key}">${esc(c.name)}</button>`).join('');
- $('ws-time').innerHTML=TIMES.map((t,i)=>`<button type="button" data-t="${i}" aria-pressed="${i===ti}">${t}</button>`).join('')}
+ $('ws-time').innerHTML=TIMES.map((t,i)=>`<button type="button" data-t="${i}" aria-pressed="${i===ti}">${t}</button>`).join('');
+ $('ws-mt').textContent=C[key].name+' 보행로 개략도'}
 function selects(){const o=C[key].nodes.map(([id,n])=>`<option value="${id}">${esc(n)}</option>`).join('');$('ws-from').innerHTML=o;$('ws-to').innerHTML=o;$('ws-from').value='gate';$('ws-to').value='dorm'}
-function draw(){const D=data(),c=D.c,on=new Set(route.rec.map(e=>e.i));const L=(A,B)=>`x1="${A.x}" y1="${A.y}" x2="${B.x}" y2="${B.y}"`;
- const sx=[-26,0,26][ti],sy=[22,12,22][ti];
- let s=`<rect width="1000" height="640" fill="#e8eede"/>`;
- s+=c.hills.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#a9b89a" stroke-width="1.5" stroke-dasharray="2 5"/>`).join('');
- if(c.water)s+=`<path d="${c.water}" fill="#bcd6d2" stroke="#9fbfba"/>`;
- s+=c.blds.map(([x,y,w,h])=>`<rect x="${x+sx}" y="${y+sy}" width="${w}" height="${h}" rx="3" fill="#506947" opacity=".2"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#c4cebb" stroke="#b4c1ae" stroke-width="2"/>`).join('');
- s+=D.E.map(e=>`<line ${L(D.N[e.a],D.N[e.b])} stroke="#fffdf2" stroke-width="18" stroke-linecap="round"/>`).join('');
- s+=D.E.filter(e=>on.has(e.i)).map(e=>`<line ${L(D.N[e.a],D.N[e.b])} stroke="var(--ws-route-band)" stroke-width="20" stroke-linecap="round"/>`).join('');
- s+=D.E.map(e=>{const l=L(D.N[e.a],D.N[e.b]);return `<line ${l} stroke="var(--ws-${grade(e)})" stroke-width="${sel===e.i?9:6}" stroke-linecap="round" ${e.stairs?'stroke-dasharray="4 7"':''}/><line ${l} stroke="transparent" stroke-width="28" data-e="${e.i}" style="cursor:pointer"><title>${esc(D.N[e.a].n)} - ${esc(D.N[e.b].n)}</title></line>`}).join('');
- s+=Object.values(D.N).map(n=>{const r=n.x>800,dx=r?-12:12;return `<circle cx="${n.x}" cy="${n.y}" r="9" fill="#fff" stroke="#1c4031" stroke-width="4"/><text x="${n.x+dx}" y="${n.y-15}" text-anchor="${r?'end':'start'}" font-size="20" font-weight="700" fill="#223829" paint-order="stroke" stroke="#f3f6ec" stroke-width="5">${esc(n.n)}</text>`}).join('');
- s+=`<circle id="ws-dot" r="11" fill="var(--ws-route)" stroke="#fff" stroke-width="3" opacity="0"/>`;$('ws-svg').innerHTML=s}
+function draw(){const D=data(),c=D.c,on=new Set(route.rec.map(e=>e.i)),sh=new Set(route.short.map(e=>e.i)),f=$('ws-from').value,t=$('ws-to').value;
+ const L=(A,B)=>`x1="${A.x}" y1="${A.y}" x2="${B.x}" y2="${B.y}"`,ln=(e,a)=>`<line ${L(D.N[e.a],D.N[e.b])} ${a}/>`;
+ const sx=[-30,0,30][ti],sy=[24,14,24][ti];
+ let s=``;
+ if(c.water)s+=`<path d="${c.water}" fill="#d6e4dc"/>`;
+ s+=`<g fill="#506947" opacity=".18">`+c.blds.map(([x,y,w,h])=>`<rect x="${x+sx}" y="${y+sy}" width="${w}" height="${h}" rx="3"/>`).join('')+`</g>`;
+ s+=`<g fill="#c4cebb" stroke="#b4c1ae" stroke-width="2">`+c.blds.map(([x,y,w,h])=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/>`).join('')+`</g>`;
+ s+=`<g stroke="#fffdf2" stroke-width="22" stroke-linecap="round">`+D.E.map(e=>ln(e,'')).join('')+`</g>`;
+ if(sel!==null)s+=ln(D.E[sel],`stroke="#d5e6a8" stroke-width="22" stroke-linecap="round"`);
+ s+=D.E.filter(e=>grade(e)==='bad').map(e=>{const A=D.N[e.a],B=D.N[e.b],mx=(A.x+B.x)/2,my=(A.y+B.y)/2;return ln(e,`stroke="var(--ws-block)" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"`)+`<path d="M${mx-7} ${my-7}l14 14m0-14l-14 14" stroke="var(--ws-block)" stroke-width="2.5" stroke-linecap="round"/>`}).join('');
+ s+=`<g class="ws-short" fill="none" stroke="var(--ws-short)" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round">`+D.E.filter(e=>sh.has(e.i)&&!on.has(e.i)).map(e=>ln(e,'')).join('')+`</g>`;
+ s+=`<g class="ws-rec" stroke="var(--ws-rec)" stroke-width="7" stroke-linecap="round">`+D.E.filter(e=>on.has(e.i)).map(e=>ln(e,'')).join('')+`</g>`;
+ s+=D.E.map(e=>`<line ${L(D.N[e.a],D.N[e.b])} stroke="transparent" stroke-width="30" data-e="${e.i}" style="cursor:pointer"><title>${esc(D.N[e.a].n)} - ${esc(D.N[e.b].n)}</title></line>`).join('');
+ s+=Object.values(D.N).map(n=>{const end=n.id===f||n.id===t,r=n.x>800,dx=r?-14:14;return (end?`<circle cx="${n.x}" cy="${n.y}" r="10" fill="#1c4031" stroke="#fff" stroke-width="4"/>`:`<circle cx="${n.x}" cy="${n.y}" r="6" fill="#fff" stroke="#8a9a86" stroke-width="2.5"/>`)+
+  `<text x="${n.x+dx}" y="${n.y-16}" text-anchor="${r?'end':'start'}" font-family="Pretendard,Apple SD Gothic Neo,Malgun Gothic,sans-serif" class="${end?'e':'n'}" paint-order="stroke" stroke="#eef2e6" stroke-width="6" stroke-linejoin="round">${esc(n.n)}</text>`}).join('');
+ s+=`<circle id="ws-dot" r="10" fill="var(--ws-lime)" stroke="#1c4031" stroke-width="4" opacity="0"/>`;$('ws-svg').innerHTML=s}
 function compute(){if(anim){cancelAnimationFrame(anim);anim=null}const D=data(),f=$('ws-from').value,t=$('ws-to').value;route.rec=dijkstra(D,f,t,cRec)||[];route.short=dijkstra(D,f,t,cShort)||[];
  const a=sum(route.short),b=sum(route.rec),r=(l,x,y)=>`<tr><td>${l}</td><td class="n">${x}</td><td class="n"><b>${y}</b></td></tr>`;
  $('ws-rows').innerHTML=f===t||!a?'<tr><td colspan="3">출발지와 도착지를 다르게 골라주세요.</td></tr>':
   r('거리',a.len+' m',b?b.len+' m':'경로 없음')+r('최대 경사',a.max>50?'계단':a.max+'%',b?b.max+'%':'-')+r('통행 불가 구간',a.bad+'곳',b?b.bad+'곳':'-')+r('둔턱',a.bumps+'개',b?b.bumps+'개':'-')+r('그늘 비율',a.shade+'%',b?b.shade+'%':'-')+r('예상 시간',a.min+'분',b?b.min+'분':'-');
  draw();spark([])}
 function info(i){const D=data(),e=D.E[i],g=grade(e);sel=i;
- $('ws-info').innerHTML=`<strong>${esc(D.N[e.a].n)} ↔ ${esc(D.N[e.b].n)}</strong> <span style="color:var(--ws-${g})">● ${gName[g]}</span><br>길이 ${e.len} m · 평균 경사 ${e.stairs?'계단 포함':e.slope+'%'} · 둔턱 ${e.bumps}개<br>진동 RMS ${e.vib} m/s² · 노면 ${esc(e.surf)} · ${TIMES[ti]} 그늘 ${Math.round(e.shade[ti]*100)}%<br><span style="font-size:12px">샘플 누적 ${12+i*3}회 주행</span>`;draw()}
+ $('ws-info').innerHTML=`<strong>${esc(D.N[e.a].n)} – ${esc(D.N[e.b].n)}</strong> · ${gName[g]}<br>길이 ${e.len} m · 평균 경사 ${e.stairs?'계단 포함':e.slope+'%'} · 둔턱 ${e.bumps}개<br>진동 RMS ${e.vib} m/s² · 노면 ${esc(e.surf)} · ${TIMES[ti]} 그늘 ${Math.round(e.shade[ti]*100)}% · 샘플 누적 ${12+i*3}회 주행`;draw()}
 let seed=1;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
 function signal(p){seed=7;const o=[];p.forEach(e=>{const n=Math.max(8,Math.round(e.len/6)),bumps=new Set(Array.from({length:e.bumps},()=>Math.floor(rnd()*n)));for(let k=0;k<n;k++)o.push({sl:e.slope+(rnd()-.5)*1.4,vb:e.vib*(.7+rnd()*.6)+(bumps.has(k)?4+rnd()*3:0)})});return o}
-function spark(sig,upto){const sv=$('ws-spark'),W=sv.clientWidth,H=sv.clientHeight;if(!W)return;const pad=30,n=sig.length,u=upto??n;
- const x=i=>pad+(W-pad-8)*(n<2?0:i/(n-1)),yS=v=>H-22-(H-44)*Math.min(v,14)/14,yV=v=>H-22-(H-44)*Math.min(v,10)/10;
- let s=`<line x1="${pad}" x2="${W-8}" y1="${yS(8.3)}" y2="${yS(8.3)}" stroke="#c23b33" stroke-dasharray="4 4"/><text x="${W-10}" y="${yS(8.3)-6}" text-anchor="end" font-size="12" fill="#c23b33">경사 한계 8.3%</text>`;
- if(!n){s+=`<text x="${W/2}" y="${H-40}" text-anchor="middle" font-size="14" fill="#566457">"추천 경로 주행 재생"을 누르면 신호가 그려집니다</text>`;sv.innerHTML=s;$('ws-stat').innerHTML='';return}
+function spark(sig,upto){const sv=$('ws-spark'),W=sv.clientWidth,H=sv.clientHeight;if(!W)return;const pad=8,n=sig.length,u=upto??n;
+ const x=i=>pad+(W-pad*2)*(n<2?0:i/(n-1)),yS=v=>H-14-(H-40)*Math.min(v,14)/14,yV=v=>H-14-(H-40)*Math.min(v,10)/10;
+ let s=`<line x1="${pad}" x2="${W-pad}" y1="${H-14}" y2="${H-14}" stroke="#e4e8de"/><line x1="${pad}" x2="${W-pad}" y1="${yS(8.3)}" y2="${yS(8.3)}" stroke="#aab9a5" stroke-dasharray="3 5"/><text x="${W-pad}" y="${yS(8.3)-7}" text-anchor="end" font-size="12" fill="#566457">경사 한계 8.3%</text>`;
+ if(!n){s+=`<text x="${W/2}" y="${H/2+20}" text-anchor="middle" font-size="14" fill="#566457">${W<420?'주행 재생을 누르면 신호가 그려집니다':'"추천 경로 주행 재생"을 누르면 신호가 그려집니다'}</text>`;sv.innerHTML=s;$('ws-stat').innerHTML='';return}
  const pts=f=>sig.slice(0,u).map((d,i)=>`${x(i).toFixed(1)},${f(d).toFixed(1)}`).join(' ');
- s+=`<polyline points="${pts(d=>yV(d.vb))}" fill="none" stroke="#d17b22" stroke-width="1.5"/><polyline points="${pts(d=>yS(d.sl))}" fill="none" stroke="#224c3b" stroke-width="2.5"/><text x="${pad}" y="14" font-size="12" fill="#224c3b">━ 경사(%)</text><text x="${pad+76}" y="14" font-size="12" fill="#d17b22">━ 진동(m/s²)</text>`;
+ s+=`<polyline points="${pts(d=>yV(d.vb))}" fill="none" stroke="var(--ws-short)" stroke-width="1.5" stroke-linejoin="round"/><polyline points="${pts(d=>yS(d.sl))}" fill="none" stroke="var(--ws-rec)" stroke-width="2.5" stroke-linejoin="round"/><text x="${pad}" y="14" font-size="12" fill="#387459">━ 경사(%)</text><text x="${pad+76}" y="14" font-size="12" fill="#997039">━ 진동(m/s²)</text>`;
  sv.innerHTML=s;const v=sig.slice(0,u);$('ws-stat').innerHTML=`<div>측정 샘플<b>${v.length}</b></div><div>둔턱 충격 감지<b>${v.filter(d=>d.vb>4).length}</b></div><div>최대 경사<b>${Math.max(...v.map(d=>d.sl)).toFixed(1)}%</b></div>`}
 function play(){if(anim)cancelAnimationFrame(anim);anim=null;if(!route.rec.length)return;const D=data(),sig=signal(route.rec);let cur=$('ws-from').value;const pts=[D.N[cur]];route.rec.forEach(e=>{cur=e.a===cur?e.b:e.a;pts.push(D.N[cur])});
  const lens=route.rec.map(e=>e.len),tot=lens.reduce((a,b)=>a+b,0),dur=Math.max(3000,tot*6),t0=performance.now(),dot=$('ws-dot'),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;dot.setAttribute('opacity',1);
