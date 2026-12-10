@@ -10,7 +10,8 @@ from PIL import Image
 
 CAMPUS = {
     "hannam": {"name": "한남대", "osm_name": "한남대학교", "search": (36.33, 127.39, 36.38, 127.45)},
-    "konkuk": {"name": "건국대", "osm_name": "건국대학교", "search": (37.52, 127.05, 37.56, 127.10)},
+    "konkuk": {"name": "건국대", "osm_name": "건국대학교", "search": (37.52, 127.05, 37.56, 127.10),
+               "fallback": (37.5372, 127.0700, 37.5472, 127.0845)},
 }
 OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
 WALK = {"footway", "path", "pedestrian", "steps", "service", "residential", "living_street", "cycleway",
@@ -35,8 +36,8 @@ def overpass(q):
 
 def campus_boundary(c):
     s, w, n, e = c["search"]
-    q = f'[out:json][timeout:120];(way["amenity"="university"]["name"="{c["osm_name"]}"]({s},{w},{n},{e});' \
-        f'relation["amenity"="university"]["name"="{c["osm_name"]}"]({s},{w},{n},{e}););out geom;'
+    q = f'[out:json][timeout:120];(way["amenity"="university"]["name"~"^{c["osm_name"]}"]({s},{w},{n},{e});' \
+        f'relation["amenity"="university"]["name"~"^{c["osm_name"]}"]({s},{w},{n},{e}););out geom;'
     d = overpass(q)
     rings = []
     for el in d["elements"]:
@@ -46,6 +47,10 @@ def campus_boundary(c):
             for m in el.get("members", []):
                 if m.get("role") == "outer" and "geometry" in m:
                     rings.append([(p["lat"], p["lon"]) for p in m["geometry"]])
+    if not rings and c.get("fallback"):
+        s, w, n, e = c["fallback"]
+        print(f'{c["osm_name"]}: OSM 경계 없음, 고정 범위 사용', file=sys.stderr)
+        rings = [[(s, w), (s, e), (n, e), (n, w), (s, w)]]
     if not rings:
         raise RuntimeError(f'{c["osm_name"]} 경계를 찾지 못함')
     rings.sort(key=lambda r: -len(r))
