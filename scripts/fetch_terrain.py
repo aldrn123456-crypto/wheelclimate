@@ -153,17 +153,28 @@ def build(key, c):
                     dense.append((a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f))
             dense.append(pts[-1])
             xy = [P(*q) for q in dense]
-            z = [elev(*q) for q in dense]
+            z0 = [elev(*q) for q in dense]
+            # DEM 잡음 완화: 앞뒤 1점 이동 평균
+            z = [sum(z0[max(0, k - 1):k + 2]) / len(z0[max(0, k - 1):k + 2]) for k in range(len(z0))]
             segs, i = [], 0
             while i < len(dense) - 1:
                 j, L = i, 0.0
                 while j < len(dense) - 1 and L < 20:
                     L += math.hypot(xy[j + 1][0] - xy[j][0], xy[j + 1][1] - xy[j][1]); j += 1
+                if L < 10 and segs:  # 짧은 꼬리는 앞 구간에 붙임
+                    prev = segs[-1]
+                    i0 = prev["i0"]
+                    L2 = prev["len"] + L
+                    prev.update({"p": xy[i0:j + 1], "len": round(L2, 1), "s": round(abs(z[j] - z[i0]) / L2 * 100, 1)})
+                    i = j
+                    continue
                 if L < 3:
                     break
                 slope = abs(z[j] - z[i]) / L * 100
-                segs.append({"p": xy[i:j + 1], "s": round(slope, 1), "len": round(L, 1)})
+                segs.append({"p": xy[i:j + 1], "s": round(slope, 1), "len": round(L, 1), "i0": i})
                 i = j
+            for g in segs:
+                g.pop("i0", None)
             paths.append({"hw": t["highway"], "steps": t["highway"] == "steps", "n": t.get("name"), "segs": segs})
     W = round((e - w) * kx, 1); H = round((n - s) * ky, 1)
     return {"key": key, "name": c["name"], "w": W, "h": H, "bbox": [s, w, n, e],
@@ -174,7 +185,7 @@ def main(out):
     data = {"generated": time.strftime("%Y-%m-%d"), "sources": {
         "paths": "OpenStreetMap contributors (ODbL), Overpass API",
         "elevation": "AWS Open Data Terrain Tiles (Terrarium, Tilezen) — 한국 지역은 주로 SRTM 30 m",
-        "note": "경사는 공공 고도 데이터 기반 추정치이며 WheelSense 실측으로 보정 예정"}, "campus": {}}
+        "note": "경사는 공공 고도 데이터(지표면 모델이라 건물·수목 높이가 섞일 수 있음) 기반 추정치이며 WheelSense 실측으로 보정 예정"}, "campus": {}}
     for k, c in CAMPUS.items():
         try:
             d = build(k, c)
