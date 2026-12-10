@@ -14,5 +14,7 @@ if (page.includes(ttag) && fs.existsSync(tfile)) page = page.replace(ttag, () =>
 // 3D 모형(three.js + 대상작 모형 데이터)은 사이트에서는 지연 로딩, 단일 파일에서는 그 자리에 바로 넣는다
 const btag = '<!-- bim-scripts -->', bfiles = ['vendor/three.min.js', 'vendor/OrbitControls.js', 'bim-data.js'].map(f => path.join(__dirname, f));
 if (page.includes(btag) && bfiles.every(f => fs.existsSync(f))) page = page.replace(btag, () => bfiles.map(f => '<script>\n' + fs.readFileSync(f, 'utf8').replace(/<\/script/gi, '<\\/script') + '\n</script>').join('\n'));
+// 이미지(assets/*.webp)는 단일 파일에서 data URI로
+page = page.replace(/src="(assets\/[^"]+\.webp)"/g, (m, f) => { const fp = path.join(__dirname, f); return fs.existsSync(fp) ? `src="data:image/webp;base64,${fs.readFileSync(fp).toString('base64')}"` : m; });
 fs.writeFileSync(out, page);
 console.log('built', path.relative(process.cwd(), out));

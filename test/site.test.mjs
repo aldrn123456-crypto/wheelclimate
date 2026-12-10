@@ -35,7 +35,7 @@ before(async () => {
       res.writeHead(404); return res.end('not found');
     }
     const type = file.endsWith('.html') ? 'text/html; charset=utf-8'
-      : file.endsWith('.js') ? 'text/javascript; charset=utf-8' : 'application/octet-stream';
+      : file.endsWith('.js') ? 'text/javascript; charset=utf-8' : file.endsWith('.webp') ? 'image/webp' : 'application/octet-stream';
     res.writeHead(200, { 'content-type': type });
     fs.createReadStream(file).pipe(res);
   });
@@ -328,3 +328,45 @@ for (const [label, viewport] of [['데스크톱 1440px', { width: 1440, height: 
     await ctx.close();
   });
 }
+
+for (const [label, viewport] of [['데스크톱 1440px', { width: 1440, height: 900 }], ['휴대폰 390px', { width: 390, height: 844 }]]) {
+  test(`첫 화면에 '가상 데이터' 예시 추천 경로가 바로 보인다 (${label})`, async () => {
+    const { ctx, page, problems } = await open(viewport);
+    const card = page.locator('#wq');
+    await card.waitFor({ state: 'visible' });
+    const r = await page.evaluate(() => {
+      const el = document.getElementById('wq'), b = el.getBoundingClientRect(), R = window.WheelRoute, D = R.buildGraph(R.CAMPUS.hannam);
+      const rec = R.summarize(R.recommend(D, 'gate', 'dorm', 1), 1), sh = R.summarize(R.shortest(D, 'gate', 'dorm'), 1);
+      return { inView: b.top >= 0 && b.bottom <= innerHeight && b.left >= 0 && b.right <= innerWidth, opacity: +getComputedStyle(el).opacity, rec, sh, data: { ...el.dataset },
+        recLines: el.querySelectorAll('g.wq-rec line').length, text: el.innerText };
+    });
+    assert.ok(r.inView, '카드가 첫 화면 안에 있어야 함');
+    assert.equal(r.opacity, 1);
+    assert.match(r.text, /가상 데이터/);
+    assert.equal(+r.data.rec, r.rec.len); assert.equal(+r.data.short, r.sh.len);
+    assert.equal(r.rec.bad, 0, '추천 경로에 통행 불가 없음');
+    assert.ok(r.sh.bad > 0 && r.rec.len > r.sh.len, '최단 경로는 통행 불가가 있어 추천과 달라야 함');
+    assert.ok(r.recLines > 0);
+    await page.screenshot({ path: path.join(outDir, `first-${viewport.width}.png`) });
+    await page.evaluate(() => window.scrollTo(0, innerHeight));
+    await page.waitForTimeout(500);
+    assert.equal(await page.evaluate(() => document.getElementById('wq').classList.contains('off')), true, '스크롤하면 카드가 사라짐');
+    assert.deepEqual(problems, []);
+    summary.push(`- 첫 화면 예시 경로 ${label}: 추천 ${r.rec.len} m(최대 ${r.rec.max}%) vs 최단 ${r.sh.len} m(통행 불가 ${r.sh.bad}곳), 가상 데이터 표시`);
+    await ctx.close();
+  });
+}
+
+test('다음 단계 섹션: 서울 앱 화면과 링크', async () => {
+  const { ctx, page, problems } = await open({ width: 1440, height: 900 });
+  await page.locator('#next').scrollIntoViewIfNeeded();
+  const img = page.locator('#next img');
+  await img.scrollIntoViewIfNeeded();
+  await page.waitForFunction(() => { const i = document.querySelector('#next img'); return i.complete && i.naturalWidth > 0; });
+  const hrefs = await page.locator('#next .wn-links a').evaluateAll(as => as.map(a => a.href));
+  assert.deepEqual(hrefs, ['https://asvf.vercel.app/', 'https://github.com/s6xybr8in/wheel_climate']);
+  assert.equal(await page.locator('nav a[href="#next"]').count(), 1);
+  assert.deepEqual(problems, []);
+  summary.push('- 다음 단계 섹션: 서울 앱 화면·링크 2개 확인');
+  await ctx.close();
+});
