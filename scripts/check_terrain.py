@@ -2,7 +2,9 @@
 import json, statistics, sys
 s = open(sys.argv[1], encoding="utf-8").read()
 d = json.loads(s[s.index("=") + 1:].rstrip().rstrip(";"))
-out, ok = [], True
+out, ok = [], "hannam" in d["campus"]
+if not ok: out.append("- 실패: 한남대 데이터 없음")
+if "konkuk" not in d["campus"]: out.append("- 참고: 건국대 데이터는 이번 실행에서 받지 못함")
 for k, c in d["campus"].items():
     segs = [g for p in c["paths"] for g in p["segs"]]
     sl = [g["s"] for g in segs]

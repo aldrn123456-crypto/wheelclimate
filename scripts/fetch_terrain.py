@@ -13,7 +13,8 @@ CAMPUS = {
     "konkuk": {"name": "건국대", "osm_name": "건국대학교", "search": (37.52, 127.05, 37.56, 127.10),
                "fallback": (37.5372, 127.0700, 37.5472, 127.0845)},
 }
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]
 WALK = {"footway", "path", "pedestrian", "steps", "service", "residential", "living_street", "cycleway",
         "unclassified", "tertiary", "secondary", "track", "corridor"}
 Z = 15
@@ -21,8 +22,8 @@ Z = 15
 
 def overpass(q):
     last = None
-    for url in OVERPASS:
-        for attempt in range(3):
+    for attempt in range(4):
+        for url in OVERPASS:
             try:
                 req = urllib.request.Request(url, data=urllib.parse.urlencode({"data": q}).encode(),
                                              headers={"User-Agent": "wheelclimate-terrain/1.0"})
@@ -30,7 +31,8 @@ def overpass(q):
                     return json.load(r)
             except Exception as e:  # noqa: BLE001
                 last = e
-                time.sleep(5 * (attempt + 1))
+                print(f'overpass 재시도 {url}: {e}', file=sys.stderr)
+                time.sleep(10 * (attempt + 1))
     raise RuntimeError(f"overpass failed: {last}")
 
 
@@ -174,7 +176,12 @@ def main(out):
         "elevation": "AWS Open Data Terrain Tiles (Terrarium, Tilezen) — 한국 지역은 주로 SRTM 30 m",
         "note": "경사는 공공 고도 데이터 기반 추정치이며 WheelSense 실측으로 보정 예정"}, "campus": {}}
     for k, c in CAMPUS.items():
-        d = build(k, c)
+        try:
+            d = build(k, c)
+        except Exception as e:  # noqa: BLE001
+            print(f'{c["name"]} 실패: {e}', file=sys.stderr)
+            continue
+        time.sleep(5)
         segs = [s for p in d["paths"] for s in p["segs"]]
         print(f'{c["name"]}: 보행로 {len(d["paths"])}개, 구간 {len(segs)}개, 건물 {len(d["buildings"])}개, '
               f'범위 {d["w"]}×{d["h"]} m', file=sys.stderr)
