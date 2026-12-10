@@ -16,7 +16,7 @@ for k, c in d["campus"].items():
     warn = sum(g["len"] for g in good if 5 < g["s"] <= 8.3)
     med = statistics.median(sl) if sl else None
     out.append(f"| {c['name']} | {len(c['paths'])} | {len(segs)} | {total/1000:.1f} km | {len(c['buildings'])} | "
-               f"{med} % | {max(sl) if sl else '-'} % | {warn/total*100:.0f} % | {over/total*100:.0f} % | {steps} | {sus/total*100:.1f} % |")
+               f"{round(med, 2) if med is not None else "-"} % | {max(sl) if sl else '-'} % | {warn/total*100:.0f} % | {over/total*100:.0f} % | {steps} | {sus/total*100:.1f} % |")
     for cond, msg in [(len(c["paths"]) >= 20, "보행로 20개 이상"), (len(c["buildings"]) >= 10, "건물 10개 이상"),
                       (len(segs) >= 100, "경사 구간 100개 이상"), (med is not None and med < 15, "경사 중앙값 15% 미만"),
                       (max(sl) <= 25, "계단·검증 필요 구간 제외 최대 경사 25% 이하"), (sus / total < 0.08, "검증 필요(DEM 이상값) 구간 8% 미만"), (500 < c["w"] < 5000 and 300 < c["h"] < 5000, "범위가 캠퍼스 크기")]:

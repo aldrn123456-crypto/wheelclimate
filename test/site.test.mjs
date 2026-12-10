@@ -236,3 +236,53 @@ test('지도 색 일관성: 경로는 두 가지 색(추천 실선·최단 점�
   assert.deepEqual(problems, []);
   await ctx.close();
 });
+
+test('실제 지형 섹션: 두 캠퍼스 보행로·건물·경사 색이 데이터와 일치하고, BIM 모형·출처가 표시된다', async () => {
+  const { ctx, page, problems } = await open({ width: 1440, height: 900 });
+  const hasData = fs.existsSync(path.join(siteDir, 'terrain-data.js'));
+  const body = await page.locator('#terrain').innerText();
+  assert.match(body, /혁신파크 아이디어 공모전/);
+  assert.match(body, /한남 브릿지 30/);
+  assert.equal(await page.locator('#terrain a[href*="XAWhhgoBUY5B4MGGjZRXMP"]').count(), 1, 'BIM 모형 링크');
+  if (!hasData) {
+    assert.match(body, /준비 중/);
+    summary.push('- 지형 섹션: terrain-data.js 없음, 준비 중 안내 표시 확인');
+    assert.deepEqual(problems, []); await ctx.close(); return;
+  }
+  const r = await page.evaluate(() => {
+    const T = window.WC_TERRAIN, out = [];
+    const cat = (g, st) => g.q ? 'q' : st || g.s > 8.3 ? 'bad' : g.s > 5 ? 'warn' : 'ok';
+    for (const btn of [...document.querySelectorAll('#wt-tabs button')].map(b => b.dataset.k)) {
+      document.querySelector(`#wt-tabs [data-k="${btn}"]`).click();
+      const c = T.campus[btn], svg = document.getElementById('wt-svg');
+      const want = c.paths.flatMap(p => p.segs.map(g => cat(g, p.steps)));
+      const got = [...svg.querySelectorAll('polyline[class^="wt-"]')].map(e => e.getAttribute('class').slice(3));
+      const colors = {};
+      svg.querySelectorAll('polyline[class^="wt-"]').forEach(e => { (colors[e.getAttribute('class')] ??= new Set()).add(getComputedStyle(e).stroke); });
+      const bb = svg.querySelector('polygon').getBBox(), vb = svg.viewBox.baseVal;
+      out.push({ key: btn, name: c.name, pressed: document.querySelector(`#wt-tabs [data-k="${btn}"]`).getAttribute('aria-pressed'),
+        segs: want.length, match: JSON.stringify(want) === JSON.stringify(got), bld: svg.querySelectorAll('g[fill="#c4cebb"] polygon').length, nb: c.buildings.length,
+        colorsPerClass: Object.values(colors).map(s => s.size), inside: bb.x >= vb.x - 1 && bb.y >= vb.y - 1 && bb.x + bb.width <= vb.x + vb.width + 1 && bb.y + bb.height <= vb.y + vb.height + 1,
+        stats: document.getElementById('wt-stats').innerText.replace(/\s+/g, ' '), src: document.getElementById('wt-src').innerText });
+    }
+    return out;
+  });
+  assert.ok(r.length >= 1 && r[0].key === 'hannam', '한남대 데이터');
+  for (const c of r) {
+    assert.equal(c.pressed, 'true');
+    assert.ok(c.segs >= 100, `${c.name} 구간 수 ${c.segs}`);
+    assert.ok(c.match, `${c.name} 구간별 색 분류가 데이터와 다름`);
+    assert.equal(c.bld, c.nb);
+    assert.ok(c.colorsPerClass.every(n => n === 1), '분류마다 한 가지 색');
+    assert.ok(c.inside, `${c.name} 캠퍼스 경계가 지도 범위를 벗어남`);
+    assert.match(c.stats, /km/);
+    assert.match(c.src, /OpenStreetMap/);
+    assert.match(c.src, /WheelSense 실측으로 보정/);
+    summary.push(`- 지형 ${c.name}: 구간 ${c.segs}개 색 분류 일치, 건물 ${c.bld}개, ${c.stats}`);
+  }
+  await page.locator('#terrain').scrollIntoViewIfNeeded();
+  await page.waitForTimeout(400);
+  await page.screenshot({ path: path.join(outDir, 'terrain-desktop.png') });
+  assert.deepEqual(problems, []);
+  await ctx.close();
+});

@@ -96,6 +96,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html route.js _site/
+          if [ -f terrain-data.js ]; then cp terrain-data.js _site/; fi
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
