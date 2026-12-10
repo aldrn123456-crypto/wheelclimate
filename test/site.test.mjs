@@ -286,3 +286,45 @@ test('실제 지형 섹션: 두 캠퍼스 보행로·건물·경사 색이 데�
   assert.deepEqual(problems, []);
   await ctx.close();
 });
+
+test('대상작 3D 모형: 모형 건물과 OSM 건물 위치가 실제로 겹친다 (저장된 이동량 재계산)', () => {
+  const read = (f, k) => { const s = fs.readFileSync(path.join(siteDir, f), 'utf8'); return JSON.parse(s.slice(s.indexOf('=') + 1).trim().replace(/;$/, '')); };
+  const B = read('bim-data.js'), T = read('terrain-data.js'), h = T.campus.hannam, [dx, dy] = B.align.hannam;
+  const cen = p => { let a = 0, x = 0, y = 0; p.forEach((q, i) => { const r = p[(i + 1) % p.length], c = q[0] * r[1] - r[0] * q[1]; a += c; x += (q[0] + r[0]) * c; y += (q[1] + r[1]) * c; }); return [x / (3 * a), y / (3 * a)]; };
+  const theirs = B.buildings.map(b => b.c);
+  let hit = 0;
+  for (const b of h.buildings) {
+    const [x, y] = cen(b.p), X = x + dx, Y = -y + dy;
+    if (theirs.some(c => Math.hypot(c[0] - X, c[1] - Y) < 8)) hit++;
+  }
+  assert.ok(hit / h.buildings.length >= 0.9, `정합 ${hit}/${h.buildings.length}`);
+  assert.ok(B.buildings.length >= 300);
+  summary.push(`- 대상작 모형 정합: 한남대 OSM 건물 ${hit}/${h.buildings.length}개가 모형 건물과 8 m 안에서 겹침, 모형 건물 ${B.buildings.length}개`);
+});
+
+for (const [label, viewport] of [['데스크톱 1440px', { width: 1440, height: 900 }], ['휴대폰 390px', { width: 390, height: 844 }]]) {
+  test(`대상작 3D 모형 섹션이 그려지고 시점 전환이 된다 (${label})`, async () => {
+    const { ctx, page, problems } = await open(viewport);
+    await page.locator('#bim').scrollIntoViewIfNeeded();
+    await page.waitForFunction(() => window.__wcBim && window.__wcBim.ready, null, { timeout: 30000 });
+    const st = await page.evaluate(() => ({ ...window.__wcBim, hannamSegs: window.WC_TERRAIN.campus.hannam.paths.reduce((a, p) => a + p.segs.length, 0) }));
+    assert.ok(st.buildings >= 300, '모형 건물 수');
+    assert.equal(st.segs, st.hannamSegs, '한남대 경사 구간을 전부 얹어야 함');
+    assert.ok(st.hubParts >= 20, '혁신허브 매스');
+    const shots = [];
+    for (const v of ['hub', 'top', 'all']) {
+      await page.click(`#wb-views [data-v="${v}"]`);
+      await page.waitForTimeout(900);
+      assert.equal(await page.evaluate(() => window.__wcBim.view), v);
+      assert.equal(await page.locator(`#wb-views [data-v="${v}"]`).getAttribute('aria-pressed'), 'true');
+      const buf = await page.locator('#wb-view canvas').screenshot();
+      shots.push(buf.length);
+      if (v === 'hub') await page.screenshot({ path: path.join(outDir, `bim-${viewport.width}.png`) });
+    }
+    assert.ok(shots.every(n => n > 20000), '3D 화면이 비어 있음 ' + shots.join(','));
+    assert.match(await page.locator('#wb-src').innerText(), /한남 브릿지 30/);
+    assert.deepEqual(problems, []);
+    summary.push(`- 3D 모형 ${label}: 모형 건물 ${st.buildings}개 + 혁신허브 매스 + 한남대 경사 구간 ${st.segs}개, 시점 3종 전환 확인`);
+    await ctx.close();
+  });
+}

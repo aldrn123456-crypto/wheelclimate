@@ -176,14 +176,14 @@ ui();selects();compute();
 .wt .wt-side{padding:clamp(22px,3vw,48px);display:flex;flex-direction:column;gap:20px}
 .wt .wt-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ws-rule)}
 .wt .wt-stats div{padding:12px 0;font-size:13px;color:var(--ws-mute)}.wt .wt-stats b{display:block;font:600 23px Arial,sans-serif;color:var(--ws-ink);margin-top:2px}
-.wt .wt-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ws-mute)}
-.wt .wt-leg i{display:inline-block;width:22px;height:5px;border-radius:3px;vertical-align:middle;margin-right:6px}
+.wt .wt-leg,.wb .wt-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ws-mute)}
+.wt .wt-leg i,.wb .wt-leg i{display:inline-block;width:22px;height:5px;border-radius:3px;vertical-align:middle;margin-right:6px}
 .wt ol.wt-flow{list-style:none;margin:0;padding:0;counter-reset:f}
 .wt ol.wt-flow li{counter-increment:f;display:grid;grid-template-columns:22px 1fr;gap:4px 10px;padding:12px 0;border-bottom:1px solid var(--ws-rule);font-size:14px;line-height:1.6}
 .wt ol.wt-flow li::before{content:counter(f);font:600 13px Arial,sans-serif;color:var(--ws-rec);padding-top:2px}
 .wt ol.wt-flow small{grid-column:2;color:var(--ws-mute);font-size:13px}
 .wt a{color:var(--ws-pine)}
-.wt .wt-src{font-size:13px;line-height:1.7;color:#546152;margin:14px 0 0}
+.wt .wt-src,.wb .wt-src{font-size:13px;line-height:1.7;color:#546152;margin:14px 0 0}
 .wt .wt-empty{position:absolute;inset:0;display:grid;place-items:center;color:var(--ws-mute);font-size:14px;padding:20px;text-align:center}
 @media(max-width:960px){.wt .wt-grid{grid-template-columns:minmax(0,1fr)}.wt .wt-map{min-height:0;aspect-ratio:1/0.85}}
 </style>
@@ -234,6 +234,117 @@ function render(){
 }
 $('wt-tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;key=b.dataset.k;render()});
 render();
+}
+</script>
+</section>
+<section id="bim" class="ws wb" aria-labelledby="wb-h">
+<style>
+.wb .wb-grid{display:grid;grid-template-columns:1.5fr 1fr;border:1px solid var(--ws-line);border-radius:22px;overflow:hidden;background:#fff}
+.wb .wb-view{position:relative;background:#eef1e8;min-height:520px;overflow:hidden}
+.wb .wb-view canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block;touch-action:pan-y}
+.wb .wb-view.drag canvas{touch-action:none}
+.wb .wb-side{padding:clamp(22px,3vw,48px);display:flex;flex-direction:column;gap:20px}
+.wb .wb-lab{position:absolute;left:0;top:0;pointer-events:none;white-space:nowrap;font-size:13px;font-weight:700;color:var(--ws-ink);background:#ffffffe6;border:1px solid #c6cec3;border-radius:14px;padding:4px 10px;transform:translate(-50%,-130%);opacity:0;transition:opacity .3s}
+.wb .wb-lab.h{background:var(--ws-pine);color:#fff;border-color:var(--ws-pine)}
+.wb .wb-lab small{font-weight:500;margin-left:6px;opacity:.8}
+.wb .wb-hint{position:absolute;right:14px;bottom:12px;font-size:12px;color:var(--ws-mute);background:#e8eedeeb;border-radius:8px;padding:5px 9px;pointer-events:none}
+.wb .wb-empty{position:absolute;inset:0;display:grid;place-items:center;color:var(--ws-mute);font-size:14px;padding:20px;text-align:center}
+.wb .wb-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ws-rule)}
+.wb .wb-stats div{padding:12px 0;font-size:13px;color:var(--ws-mute)}.wb .wb-stats b{display:block;font:600 23px Arial,sans-serif;color:var(--ws-ink);margin-top:2px}
+.wb .wb-side p{margin:0;font-size:14px;line-height:1.7;color:#475446}
+@media(max-width:960px){.wb .wb-grid{grid-template-columns:minmax(0,1fr)}.wb .wb-view{min-height:0;aspect-ratio:1/0.9}}
+@media(max-width:600px){.wb #wb-views{width:100%}.wb #wb-views button{padding:0 10px}}
+</style>
+<div class="ws-intro">
+  <div><h2 id="wb-h">대상작 3D 모형 위에서<br>경사를 봅니다.</h2>
+  <p>혁신파크 아이디어 공모전 대상작 ‘한남 브릿지 30’의 3D 모형을 그대로 가져왔습니다. 모형의 건물 윤곽과 산학연혁신허브 매스 위에 한남대 실제 보행로의 추정 경사를 얹었습니다.</p></div>
+  <div class="ws-seg" id="wb-views" role="group" aria-label="시점 선택"><button type="button" data-v="all" aria-pressed="true">캠퍼스 전체</button><button type="button" data-v="hub" aria-pressed="false">혁신허브</button><button type="button" data-v="top" aria-pressed="false">위에서</button></div>
+</div>
+<div class="wb-grid">
+  <div class="wb-view" id="wb-view"><div class="ws-mt"><i></i><span>한남 브릿지 30 모형 · 한남대 실제 경사</span></div><span class="wb-hint" id="wb-hint">끌어서 돌리기 · 휠로 확대</span></div>
+  <div class="wb-side">
+    <div class="wb-stats" id="wb-stats"><div>모형 건물<b>-</b></div><div>위치 정합<b>-</b></div><div>얹은 보행로<b>-</b></div></div>
+    <div class="wt-leg"><span><i style="background:#387459"></i>경사 5% 이하</span><span><i style="background:#997039"></i>5–8.3%</span><span><i style="background:#b9a99a"></i>8.3% 초과·계단</span><span><i style="background:repeating-linear-gradient(90deg,#a3aca0 0 2px,transparent 2px 6px)"></i>현장 확인 필요</span></div>
+    <p>모형 평면과 OpenStreetMap 건물을 겹쳐 위치를 맞췄습니다. 같은 자리에 있는 건물 수가 위치 정합 값입니다. 흰 매스는 모형의 혁신허브(7층·공용 공간 1층)이고, 연두 선은 모형의 ‘브릿지’ 축인 캠퍼스 중심과 혁신허브를 잇는 직선입니다.</p>
+    <p>건물 높이는 모형과 같은 가정값(면적 기준 7.5–18 m)입니다. 파일럿 단계에서 V-World 3D 건물과 국토지리정보원 수치표고모델로 바꿀 예정입니다.</p>
+  </div>
+</div>
+<p class="wt-src" id="wb-src"></p>
+<!-- bim-scripts -->
+<script>
+{
+const $=id=>document.getElementById(id),view=$('wb-view');
+const need=[['THREE','vendor/three.min.js'],['THREE.OrbitControls','vendor/OrbitControls.js'],['WC_BIM','bim-data.js']];
+const has=k=>k.split('.').reduce((o,p)=>o&&o[p],window);
+const load=src=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>no(new Error(src));document.head.appendChild(s)});
+async function boot(){try{for(const [k,src] of need)if(!has(k))await load(src);init()}catch(e){view.insertAdjacentHTML('beforeend','<div class="wb-empty">3D 모형을 불러오지 못했습니다.</div>')}}
+function init(){
+ const B=window.WC_BIM,T=window.WC_TERRAIN,c=T&&T.campus&&T.campus.hannam;
+ if(!B||!c){view.insertAdjacentHTML('beforeend','<div class="wb-empty">모형 또는 지형 데이터를 준비 중입니다.</div>');return}
+ const [dx,dy]=B.align.hannam,[hx,hy]=B.hub,FH=B.fh;
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ // 평면 좌표(m, 북쪽 +y) → three.js
+ const P=(x,y,z=0)=>new THREE.Vector3(x,z,-y);
+ const fromT=(p)=>[p[0]+dx,-p[1]+dy];                 // terrain-data 좌표 → 모형 평면
+ const fromHub=(u,v)=>[hx-v,hy+u];                    // 모형 혁신허브 좌표 → 모형 평면
+ const R=new THREE.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;view.prepend(R.domElement);
+ const S=new THREE.Scene();S.background=new THREE.Color(0xeef1e8);
+ const cam=new THREE.PerspectiveCamera(32,1,1,6000);
+ const O=new THREE.OrbitControls(cam,R.domElement);O.maxPolarAngle=Math.PI/2-.05;O.minDistance=40;O.maxDistance=2200;O.enableDamping=false;O.screenSpacePanning=false;
+ S.add(new THREE.HemisphereLight(0xffffff,0xc9d2c0,.75));
+ const sun=new THREE.DirectionalLight(0xfff6e6,.55);sun.position.set(-500,700,300);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-700,right:700,top:700,bottom:-700,near:10,far:2500});sun.shadow.bias=-.0008;S.add(sun);
+ const lam=(col,o={})=>new THREE.MeshLambertMaterial(Object.assign({color:col},o));
+ // 캠퍼스 경계·바닥
+ const bnd=c.boundary.map(r=>r.map(fromT)),all=bnd.flat(),xs=all.map(p=>p[0]),ys=all.map(p=>p[1]);
+ const cx=(Math.min(...xs)+Math.max(...xs))/2,cy=(Math.min(...ys)+Math.max(...ys))/2;
+ const gnd=new THREE.Mesh(new THREE.PlaneGeometry(4000,4000),lam(0xe3e9da));gnd.rotation.x=-Math.PI/2;gnd.receiveShadow=true;S.add(gnd);
+ bnd.forEach(r=>{const g=new THREE.ShapeGeometry(new THREE.Shape(r.map(p=>new THREE.Vector2(p[0],p[1]))));g.rotateX(-Math.PI/2);const m=new THREE.Mesh(g,lam(0xeef2e6));m.position.y=.05;m.receiveShadow=true;S.add(m);
+  const l=new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(r.map(p=>P(p[0],p[1],.3))),new THREE.LineBasicMaterial({color:0xb8c4ae}));S.add(l)});
+ // 모형 건물 (대상작과 같은 높이 가정)
+ const bM=lam(0xd3dacb),edge=new THREE.LineBasicMaterial({color:0xa9b6a2});let nb=0;
+ B.buildings.forEach(b=>{const h=b.a<150?7.5:b.a<500?10.5:b.a<1500?14:18;const g=new THREE.ExtrudeGeometry(new THREE.Shape(b.p.map(q=>new THREE.Vector2(q[0],q[1]))),{depth:h,bevelEnabled:false});g.rotateX(-Math.PI/2);
+  const m=new THREE.Mesh(g,bM);m.castShadow=m.receiveShadow=true;S.add(m,new THREE.LineSegments(new THREE.EdgesGeometry(g,30),edge));nb++});
+ // 혁신허브 매스 (대상작 모형 수치 그대로, 혁신허브 좌표계 → 평면)
+ const hubG=new THREE.Group();S.add(hubG);
+ const white=lam(0xffffff),glass=lam(0xb9d3c4,{transparent:true,opacity:.55}),roof=lam(0x6f9a5e),hubEdge=new THREE.LineBasicMaterial({color:0x244d3b});
+ function hbox(u0,u1,v0,v1,z0,z1,mat){const a=fromHub(u0,v0),b=fromHub(u1,v1),x0=Math.min(a[0],b[0]),x1=Math.max(a[0],b[0]),y0=Math.min(a[1],b[1]),y1=Math.max(a[1],b[1]);
+  const g=new THREE.BoxGeometry(x1-x0,z1-z0,y1-y0),m=new THREE.Mesh(g,mat);m.position.copy(P((x0+x1)/2,(y0+y1)/2,(z0+z1)/2));m.castShadow=!mat.transparent;m.receiveShadow=true;
+  const e=new THREE.LineSegments(new THREE.EdgesGeometry(g),hubEdge);e.position.copy(m.position);hubG.add(m,e)}
+ hbox(-55,15,10,34,0,FH,glass);for(let k=1;k<7;k++)hbox(-55,15,10,34,k*FH+.05,(k+1)*FH,white);
+ hbox(-38,22,-34,-14,0,4*FH,white);hbox(28,46,-20,20,0,2*FH,white);
+ [[15,28,12,30,4],[22,28,-32,-16,3],[-55,-41,-14,10,4]].forEach(a=>hbox(a[0],a[1],a[2],a[3],0,a[4]*FH,glass));
+ hbox(-30,10,-32,-16,4*FH,4*FH+.4,roof);hbox(30,44,-18,18,2*FH,2*FH+.4,roof);
+ {const r=[[-65,-43.5],[65,-43.5],[65,43.5],[-65,43.5]].map(q=>fromHub(...q));const l=new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(r.map(p=>P(p[0],p[1],.4))),new THREE.LineDashedMaterial({color:0x244d3b,dashSize:3,gapSize:2}));l.computeLineDistances();S.add(l)}
+ // 실제 보행로 경사 (terrain-data와 같은 분류·색)
+ const cat=(g,st)=>g.q?'q':st||g.s>8.3?'bad':g.s>5?'warn':'ok',COL={ok:0x387459,warn:0x997039,bad:0xb9a99a,q:0xa3aca0},W={ok:1.6,warn:1.6,bad:1.3,q:.8};
+ const segG=new THREE.Group();S.add(segG);let ns=0,len=0;const counts={ok:0,warn:0,bad:0,q:0};
+ c.paths.forEach(p=>p.segs.forEach(g=>{const k=cat(g,p.steps);const pts=g.p.map(fromT).map(q=>P(q[0],q[1],1.2));if(pts.length<2)return;
+  const cv=new THREE.CurvePath();for(let i=1;i<pts.length;i++)cv.add(new THREE.LineCurve3(pts[i-1],pts[i]));
+  const m=new THREE.Mesh(new THREE.TubeGeometry(cv,Math.max(2,pts.length*2),W[k],6,false),new THREE.MeshBasicMaterial({color:COL[k]}));m.userData.k=k;segG.add(m);ns++;len+=g.len;counts[k]++}));
+ // 브릿지 축: 모형의 캠퍼스 중심 ↔ 혁신허브
+ const CAMPUS=[430,600],A=P(CAMPUS[0],CAMPUS[1],2),Bp=P(hx,hy,2),M=A.clone().lerp(Bp,.5);M.y+=60;
+ S.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.QuadraticBezierCurve3(A,M,Bp),64,1.4,8,false),new THREE.MeshBasicMaterial({color:0xb6d95a})));
+ // 라벨
+ const labs=[[P(hx,hy,36),'산학연혁신허브','한남 브릿지 30',1],[P(CAMPUS[0],CAMPUS[1],24),'캠퍼스 중심',''],[M.clone().setY(M.y+8),'브릿지 축','약 '+Math.round(Math.hypot(hx-CAMPUS[0],hy-CAMPUS[1]))+' m']].map(([v,t,s,h])=>{const d=document.createElement('div');d.className='wb-lab'+(h?' h':'');d.innerHTML=t+(s?'<small>'+s+'</small>':'');view.appendChild(d);return{v,d}});
+ const tv=new THREE.Vector3();
+ function render(){R.render(S,cam);const w=view.clientWidth,h=view.clientHeight;labs.forEach(l=>{tv.copy(l.v).project(cam);const on=tv.z<1&&Math.abs(tv.x)<1.05&&Math.abs(tv.y)<1.05;l.d.style.opacity=on?1:0;if(on)l.d.style.transform=`translate(${((tv.x+1)/2*w).toFixed(1)}px,${((1-tv.y)/2*h).toFixed(1)}px) translate(-50%,-130%)`})}
+ // 시점
+ const V={all:{t:[cx,cy,0],d:[-.55,-1.0,.85],r:Math.max(Math.max(...xs)-Math.min(...xs),Math.max(...ys)-Math.min(...ys))*1.05},hub:{t:[hx,hy,8],d:[-.9,-.8,.6],r:260},top:{t:[cx,cy,0],d:[0,-.001,1],r:Math.max(Math.max(...xs)-Math.min(...xs),Math.max(...ys)-Math.min(...ys))*1.25}};
+ let anim=0;
+ function go(k,now){const v=V[k],n=Math.hypot(...v.d),tg=P(...v.t),pos=tg.clone().add(P(v.d[0]/n*v.r,v.d[1]/n*v.r,v.d[2]/n*v.r));
+  $('wb-views').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===k));window.__wcBim.view=k;
+  const f=cam.position.clone(),ft=O.target.clone();cancelAnimationFrame(anim);let t=0;
+  const step=()=>{t=Math.min(1,t+.04);const e=now||reduce?1:(t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2);cam.position.lerpVectors(f,pos,e);O.target.lerpVectors(ft,tg,e);O.update();render();if(e<1)anim=requestAnimationFrame(step)};step()}
+ function size(){const w=view.clientWidth,h=view.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();render()}
+ O.addEventListener('change',render);new ResizeObserver(size).observe(view);
+ $('wb-views').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(b.dataset.v)});
+ const fine=matchMedia('(pointer:fine)').matches;O.enabled=fine;view.classList.toggle('drag',fine);if(!fine)$('wb-hint').textContent='버튼으로 시점 바꾸기';
+ window.__wcBim={ready:true,buildings:nb,segs:ns,counts,len:Math.round(len),hubParts:hubG.children.length,align:B.align,view:'all'};
+ $('wb-stats').innerHTML=`<div>모형 건물<b>${nb}</b></div><div>위치 정합<b>${B.align.matched}/${B.align.of}</b></div><div>얹은 보행로<b>${(len/1000).toFixed(1)} km</b></div>`;
+ $('wb-src').textContent=`모형: ${B.source}. 보행로·경사: ${T.sources.paths} · ${T.sources.elevation}. 경사는 추정치이며 WheelSense 실측으로 보정할 예정입니다.`;
+ size();go('all',true);
+}
+const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();boot()}},{rootMargin:'600px 0px'});io.observe(view);
 }
 </script>
 </section>

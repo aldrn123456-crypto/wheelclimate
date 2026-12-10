@@ -95,7 +95,7 @@ jobs:
       - name: Pages용 파일 묶기
         run: |
           mkdir -p _site
-          cp index.html route.js _site/
+          cp -r index.html route.js bim-data.js vendor _site/
           if [ -f terrain-data.js ]; then cp terrain-data.js _site/; fi
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
@@ -121,7 +121,7 @@ jobs:
           URL: ${{ steps.deployment.outputs.page_url }}
         run: |
           set -e
-          for f in "" route.js terrain-data.js; do
+          for f in "" route.js terrain-data.js bim-data.js vendor/three.min.js; do
             for i in 1 2 3 4 5 6; do
               code=$(curl -s -o /tmp/f -w "%{http_code}" "${URL}${f}")
               [ "$code" = 200 ] && break; sleep 10
