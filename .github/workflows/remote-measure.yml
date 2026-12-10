@@ -20,16 +20,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install pillow rasterio playwright && python -m playwright install --with-deps chromium
-      - run: python measure/remote_measure.py
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python measure/kakao_vp.py
+        continue-on-error: true
       - name: measure-out 브랜치에 결과 저장
         if: always()
         run: |
-          mkdir -p /tmp/o && cp -r measure/out/. /tmp/o/ || true
+          mkdir -p /tmp/o && cp -r measure/out_vp/. /tmp/o/ || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout --orphan measure-out
+          git checkout --orphan measure-out-vp
           git rm -rq --cached . && git clean -fdq -e /tmp
           cp -r /tmp/o/. . && echo "run ${{ github.run_id }} $(date -u)" > RUN.txt
           git add -A && git commit -qm "remote-measure ${{ github.sha }}"
-          git push -f origin measure-out
+          git push -f origin measure-out-vp
