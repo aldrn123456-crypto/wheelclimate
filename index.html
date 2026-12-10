@@ -41,7 +41,7 @@
 </div></section>
 <section id="campus" class="ws" aria-labelledby="ws-h">
 <style>
-.ws{--ws-pine:#224c3b;--ws-deep:#1b362a;--ws-lime:#e0f2ae;--ws-ink:#202f26;--ws-mute:#566457;--ws-line:#cbd2c4;--ws-land:#e8eede;--ws-ok:#2f8f6a;--ws-warn:#d17b22;--ws-bad:#c23b33;--ws-route:#224c3b;background:#f6f6ef;color:var(--ws-ink);padding:clamp(64px,9vw,140px) var(--edge,24px)}
+.ws{--ws-pine:#224c3b;--ws-deep:#1b362a;--ws-lime:#e0f2ae;--ws-ink:#202f26;--ws-mute:#566457;--ws-line:#cbd2c4;--ws-land:#e8eede;--ws-ok:#2f8f6a;--ws-warn:#d17b22;--ws-bad:#c23b33;--ws-route:#224c3b;--ws-route-band:#a7bfad;background:#f6f6ef;color:var(--ws-ink);padding:clamp(64px,9vw,140px) var(--edge,24px)}
 .ws *{box-sizing:border-box;min-width:0}
 .ws h2{font-size:clamp(34px,3.3vw,52px);line-height:1.2;letter-spacing:-.055em;margin:0}
 .ws .ws-intro{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between;margin-bottom:clamp(20px,3vw,36px)}
@@ -90,7 +90,7 @@
     <div><span class="ws-lbl">출발 시각</span><div class="ws-seg" id="ws-time" role="group" aria-label="출발 시각"></div></div>
     <table><thead><tr><th>비교 항목</th><th class="n">최단</th><th class="n">추천</th></tr></thead><tbody id="ws-rows"></tbody></table>
     <button type="button" class="ws-play" id="ws-play">추천 경로 주행 재생 ↗</button>
-    <div class="ws-leg"><span><i style="background:var(--ws-ok)"></i>양호 · 경사 5% 이하</span><span><i style="background:var(--ws-warn)"></i>주의 · 5–8.3%</span><span><i style="background:var(--ws-bad)"></i>통행 불가 · 8.3% 초과, 계단</span><span><i style="background:var(--ws-pine);opacity:.35"></i>추천 경로</span></div>
+    <div class="ws-leg"><span><i style="background:var(--ws-ok)"></i>양호 · 경사 5% 이하</span><span><i style="background:var(--ws-warn)"></i>주의 · 5–8.3%</span><span><i style="background:var(--ws-bad)"></i>통행 불가 · 8.3% 초과, 계단</span><span><i style="background:var(--ws-route-band)"></i>추천 경로</span></div>
     <div class="ws-info" id="ws-info">지도에서 구간을 누르면 측정값이 여기에 표시됩니다.</div>
   </div>
 </div>
@@ -122,9 +122,10 @@ function draw(){const D=data(),c=D.c,on=new Set(route.rec.map(e=>e.i));const L=(
  if(c.water)s+=`<path d="${c.water}" fill="#bcd6d2" stroke="#9fbfba"/>`;
  s+=c.blds.map(([x,y,w,h])=>`<rect x="${x+sx}" y="${y+sy}" width="${w}" height="${h}" rx="3" fill="#506947" opacity=".2"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="#c4cebb" stroke="#b4c1ae" stroke-width="2"/>`).join('');
  s+=D.E.map(e=>`<line ${L(D.N[e.a],D.N[e.b])} stroke="#fffdf2" stroke-width="18" stroke-linecap="round"/>`).join('');
- s+=D.E.map(e=>{const l=L(D.N[e.a],D.N[e.b]);return(on.has(e.i)?`<line ${l} stroke="var(--ws-pine)" stroke-width="20" stroke-opacity=".28" stroke-linecap="round"/>`:'')+`<line ${l} stroke="var(--ws-${grade(e)})" stroke-width="${sel===e.i?9:6}" stroke-linecap="round" ${e.stairs?'stroke-dasharray="4 7"':''}/><line ${l} stroke="transparent" stroke-width="28" data-e="${e.i}" style="cursor:pointer"><title>${esc(D.N[e.a].n)} - ${esc(D.N[e.b].n)}</title></line>`}).join('');
+ s+=D.E.filter(e=>on.has(e.i)).map(e=>`<line ${L(D.N[e.a],D.N[e.b])} stroke="var(--ws-route-band)" stroke-width="20" stroke-linecap="round"/>`).join('');
+ s+=D.E.map(e=>{const l=L(D.N[e.a],D.N[e.b]);return `<line ${l} stroke="var(--ws-${grade(e)})" stroke-width="${sel===e.i?9:6}" stroke-linecap="round" ${e.stairs?'stroke-dasharray="4 7"':''}/><line ${l} stroke="transparent" stroke-width="28" data-e="${e.i}" style="cursor:pointer"><title>${esc(D.N[e.a].n)} - ${esc(D.N[e.b].n)}</title></line>`}).join('');
  s+=Object.values(D.N).map(n=>{const r=n.x>800,dx=r?-12:12;return `<circle cx="${n.x}" cy="${n.y}" r="9" fill="#fff" stroke="#1c4031" stroke-width="4"/><text x="${n.x+dx}" y="${n.y-15}" text-anchor="${r?'end':'start'}" font-size="20" font-weight="700" fill="#223829" paint-order="stroke" stroke="#f3f6ec" stroke-width="5">${esc(n.n)}</text>`}).join('');
- s+=`<circle id="ws-dot" r="11" fill="#d17b22" stroke="#fff" stroke-width="3" opacity="0"/>`;$('ws-svg').innerHTML=s}
+ s+=`<circle id="ws-dot" r="11" fill="var(--ws-route)" stroke="#fff" stroke-width="3" opacity="0"/>`;$('ws-svg').innerHTML=s}
 function compute(){if(anim){cancelAnimationFrame(anim);anim=null}const D=data(),f=$('ws-from').value,t=$('ws-to').value;route.rec=dijkstra(D,f,t,cRec)||[];route.short=dijkstra(D,f,t,cShort)||[];
  const a=sum(route.short),b=sum(route.rec),r=(l,x,y)=>`<tr><td>${l}</td><td class="n">${x}</td><td class="n"><b>${y}</b></td></tr>`;
  $('ws-rows').innerHTML=f===t||!a?'<tr><td colspan="3">출발지와 도착지를 다르게 골라주세요.</td></tr>':

@@ -199,3 +199,40 @@ test(`캠퍼스 경로 비교 표본 ${SAMPLES}건`, async () => {
   assert.deepEqual(problems, []);
   await ctx.close();
 });
+
+test('지도 색 일관성: 추천 경로 띠가 등급 색 선을 덮지 않고, 범례와 같은 색이다 (384개 상태 전수)', async () => {
+  const { ctx, page, problems } = await open({ width: 1440, height: 900 });
+  const r = await page.evaluate(() => {
+    const $ = id => document.getElementById(id);
+    const legend = [...document.querySelectorAll('.ws-leg span')].find(s => s.textContent.includes('추천 경로')).querySelector('i');
+    const legendColor = getComputedStyle(legend).backgroundColor;
+    let n = 0, covered = 0, translucent = 0, bandColors = new Set(), gradeColors = {};
+    for (const k of [...$('ws-tabs').querySelectorAll('button')].map(b => b.dataset.k)) {
+      $('ws-tabs').querySelector(`[data-k="${k}"]`).click();
+      for (const t of [0, 1, 2]) {
+        $('ws-time').querySelector(`[data-t="${t}"]`).click();
+        const ids = [...$('ws-from').options].map(o => o.value);
+        for (const f of ids) for (const to of ids) {
+          $('ws-from').value = f; $('ws-to').value = to; $('ws-to').dispatchEvent(new Event('change')); n++;
+          const els = [...$('ws-svg').children];
+          const isGrade = e => /var\(--ws-(ok|warn|bad)\)/.test(e.getAttribute('stroke') || '');
+          const first = els.findIndex(isGrade);
+          const bands = els.filter(e => /ws-route-band/.test(e.getAttribute('stroke') || ''));
+          if (els.slice(first).some(e => bands.includes(e))) covered++;
+          if (els.some(e => e.hasAttribute('stroke-opacity') || (e.getAttribute('opacity') && e.tagName === 'line'))) translucent++;
+          bands.forEach(e => bandColors.add(getComputedStyle(e).stroke));
+          els.filter(isGrade).forEach(e => { const g = e.getAttribute('stroke'); (gradeColors[g] ??= new Set()).add(getComputedStyle(e).stroke); });
+        }
+      }
+    }
+    return { n, covered, translucent, legendColor, bandColors: [...bandColors], gradeColors: Object.fromEntries(Object.entries(gradeColors).map(([k, v]) => [k, [...v]])) };
+  });
+  assert.equal(r.n, 384);
+  assert.equal(r.covered, 0, '추천 경로 띠가 등급 색 선 위에 그려진 상태 수');
+  assert.equal(r.translucent, 0, '반투명 선이 있는 상태 수');
+  assert.deepEqual(r.bandColors, [r.legendColor], '지도 띠 색 = 범례 색');
+  for (const [g, cs] of Object.entries(r.gradeColors)) assert.equal(cs.length, 1, g + ' 색이 한 가지');
+  summary.push(`- 지도 색 일관성 384개 상태: 띠가 등급 선을 덮은 상태 0, 띠 색 ${r.bandColors[0]} = 범례 색`);
+  assert.deepEqual(problems, []);
+  await ctx.close();
+});
