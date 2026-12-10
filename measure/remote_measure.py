@@ -158,41 +158,45 @@ def street_shots(targets):
         ctx = br.new_context(viewport={'width': 1280, 'height': 960}, locale='ko-KR')
         pg = ctx.new_page()
         for t in targets:
-            a, b = t['pts'][0], t['pts'][-1]
-            mid = t['pts'][len(t['pts']) // 2]
-            hd = bearing(a, b)
-            r = res.setdefault(t['id'], {})
-            for tag, (pt, h) in {'gsv_fwd': (a, hd), 'gsv_back': (b, (hd + 180) % 360),
-                                 'gsv_mid': (mid, hd)}.items():
-                for pitch in (0, 8):
-                    url = (f"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint={pt[0]},{pt[1]}"
-                           f"&heading={hd if tag != 'gsv_back' else h:.1f}&pitch={pitch}&fov=90")
-                    try:
-                        pg.goto(url, timeout=60000)
-                        pg.wait_for_timeout(9000)
-                        fn = f"{OUT}/{t['id']}_{tag}_p{pitch}.png"
-                        pg.screenshot(path=fn)
-                        r[f'{tag}_p{pitch}'] = {'file': fn, 'final_url': pg.url}
-                    except Exception as e:  # noqa: BLE001
-                        r[f'{tag}_p{pitch}'] = {'error': str(e)[:200]}
-            for tag, pt in {'kakao_a': a, 'kakao_mid': mid}.items():
-                try:
-                    pg.goto(f"https://map.kakao.com/link/roadview/{pt[0]},{pt[1]}", timeout=60000)
-                    pg.wait_for_timeout(9000)
-                    fn = f"{OUT}/{t['id']}_{tag}.png"
-                    pg.screenshot(path=fn)
-                    r[tag] = {'file': fn, 'final_url': pg.url}
-                except Exception as e:  # noqa: BLE001
-                    r[tag] = {'error': str(e)[:200]}
-            # 위성(구글) 고배율
-            try:
-                pg.goto(f"https://www.google.com/maps/@{mid[0]},{mid[1]},45m/data=!3m1!1e3", timeout=60000)
-                pg.wait_for_timeout(8000)
-                fn = f"{OUT}/{t['id']}_gsat.png"
-                pg.screenshot(path=fn)
-                r['gsat'] = {'file': fn}
-            except Exception as e:  # noqa: BLE001
-                r['gsat'] = {'error': str(e)[:200]}
+          try:
+              a, b = t['pts'][0], t['pts'][-1]
+              mid = t['pts'][len(t['pts']) // 2]
+              hd = bearing(a, b)
+              r = res.setdefault(t['id'], {})
+              for tag, (pt, h) in {'gsv_fwd': (a, hd), 'gsv_back': (b, (hd + 180) % 360),
+                                   'gsv_mid': (mid, hd)}.items():
+                  for pitch in (0, 8):
+                      url = (f"https://www.google.com/maps/@?api=1&map_action=pano&viewpoint={pt[0]},{pt[1]}"
+                             f"&heading={hd if tag != 'gsv_back' else h:.1f}&pitch={pitch}&fov=90")
+                      try:
+                          pg.goto(url, timeout=60000)
+                          pg.wait_for_timeout(9000)
+                          fn = f"{OUT}/{t['id']}_{tag}_p{pitch}.png"
+                          pg.screenshot(path=fn)
+                          r[f'{tag}_p{pitch}'] = {'file': fn, 'final_url': pg.url}
+                      except Exception as e:  # noqa: BLE001
+                          r[f'{tag}_p{pitch}'] = {'error': str(e)[:200]}
+              for tag, pt in {'kakao_a': a, 'kakao_mid': mid}.items():
+                  try:
+                      pg.goto(f"https://map.kakao.com/link/roadview/{pt[0]},{pt[1]}", timeout=60000)
+                      pg.wait_for_timeout(9000)
+                      fn = f"{OUT}/{t['id']}_{tag}.png"
+                      pg.screenshot(path=fn)
+                      r[tag] = {'file': fn, 'final_url': pg.url}
+                  except Exception as e:  # noqa: BLE001
+                      r[tag] = {'error': str(e)[:200]}
+              # 위성(구글) 고배율
+              try:
+                  pg.goto(f"https://www.google.com/maps/@{mid[0]},{mid[1]},45m/data=!3m1!1e3", timeout=60000)
+                  pg.wait_for_timeout(8000)
+                  fn = f"{OUT}/{t['id']}_gsat.png"
+                  pg.screenshot(path=fn)
+                  r['gsat'] = {'file': fn}
+              except Exception as e:  # noqa: BLE001
+                  r['gsat'] = {'error': str(e)[:200]}
+          except Exception as e:  # noqa: BLE001
+            res.setdefault(t['id'], {})['fatal'] = str(e)[:300]
+          json.dump(res, open(f'{OUT}/shots.json', 'w'), ensure_ascii=False, indent=1)
         br.close()
     return res
 
@@ -214,9 +218,20 @@ def main():
         rows.append(row)
         print(row)
     json.dump(rows, open(f'{OUT}/dem.json', 'w'), ensure_ascii=False, indent=1)
-    json.dump(osm_features(), open(f'{OUT}/osm.json', 'w'), ensure_ascii=False)
-    shots = street_shots(T['targets'])
-    json.dump(shots, open(f'{OUT}/shots.json', 'w'), ensure_ascii=False, indent=1)
+    import traceback
+    errs = []
+    if os.environ.get('SKIP_DEM') is None:
+        pass
+    try:
+        json.dump(osm_features(), open(f'{OUT}/osm.json', 'w'), ensure_ascii=False)
+    except Exception:  # noqa: BLE001
+        errs.append(traceback.format_exc())
+    try:
+        shots = street_shots(T['targets'])
+        json.dump(shots, open(f'{OUT}/shots.json', 'w'), ensure_ascii=False, indent=1)
+    except Exception:  # noqa: BLE001
+        errs.append(traceback.format_exc())
+    open(f'{OUT}/errors.txt', 'w').write('\n\n'.join(errs) or 'ok')
 
 
 if __name__ == '__main__':
