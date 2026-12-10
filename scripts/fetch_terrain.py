@@ -20,6 +20,9 @@ WALK = {"footway", "path", "pedestrian", "steps", "service", "residential", "liv
 Z = 15
 
 
+SUSPECT = 25  # % 이상이면 DEM 이상값 의심
+
+
 def overpass(q):
     last = None
     for attempt in range(4):
@@ -173,9 +176,13 @@ def build(key, c):
                 slope = abs(z[j] - z[i]) / L * 100
                 segs.append({"p": xy[i:j + 1], "s": round(slope, 1), "len": round(L, 1), "i0": i})
                 i = j
+            steps = t["highway"] == "steps"
             for g in segs:
                 g.pop("i0", None)
-            paths.append({"hw": t["highway"], "steps": t["highway"] == "steps", "n": t.get("name"), "segs": segs})
+                # 30 m 해상도 지표면 모델의 한계: 계단이 아닌데 25% 넘게 나오면 건물·수목·절개지 영향으로 보고 '검증 필요'로 표시
+                if not steps and g["s"] > SUSPECT:
+                    g["q"] = 1
+            paths.append({"hw": t["highway"], "steps": steps, "n": t.get("name"), "segs": segs})
     W = round((e - w) * kx, 1); H = round((n - s) * ky, 1)
     return {"key": key, "name": c["name"], "w": W, "h": H, "bbox": [s, w, n, e],
             "boundary": [[P(*q) for q in r] for r in rings], "paths": paths, "buildings": blds}
